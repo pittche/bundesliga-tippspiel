@@ -1,124 +1,109 @@
 {
   "news": [
     {
-      "title": "Ebnoutalib sichert Eintracht Frankfurt Punkt beim VfB Stuttgart",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Union Berlin trennt sich von Trainer Lustrinelli – Heldt im Sommer weg",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "LaLiga: Real Madrid patzt gegen Alavés, Bellingham fliegt für Schwalbe",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Hannover 96 besteht auch in Osnabrück - Aufholjagd unter Sandro Wagner",
-      "source": "transfermarkt",
-      "sentiment": 0.45
-    },
-    {
-      "title": "4 Jahre Hinarbeiten aufs HSV-Comeback: Vuskovic überzeugt gegen FC Bayern",
+      "title": "U17-WM: 268 Tore, Spaniens Rekordlauf und Überraschungen",
       "source": "transfermarkt",
       "sentiment": 0.6
     },
     {
-      "title": "FC Bayerns Not immer größer: Laimer fehlt lange, Kimmich spricht über Rot",
-      "source": "transfermarkt",
-      "sentiment": -0.35
-    },
-    {
-      "title": "Palmeiras gewinnt Copa Libertadores - Brasilien erobert Führung",
-      "source": "transfermarkt",
-      "sentiment": 0.53
-    },
-    {
-      "title": "3. Liga: Preußen Münster entlässt Wörle: „Entwicklung alarmierend“",
+      "title": "Elf des 11. Bundesliga-Spieltages: Marino & Bülter räumen ab – Vuskovic dabei",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Wie Pochettino den Horror bei Manchester United beenden will",
+      "title": "RB Leipzig: Benjamin Henrichs kämpft und will mehr spielen",
       "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Union Berlin: Zingler erklärt Lustrinelli-Aus – Thorup soll übernehmen",
-      "source": "transfermarkt",
-      "sentiment": -0.65
-    },
-    {
-      "title": "LIVE! Verfolgerduell im Breisgau: Freiburg empfängt Leipzig",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "\"Hoffe, du vergisst das nicht\": Kettemanns bemerkenswerte Botschaft an Muslic",
-      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Zingler: \"Wenn wir so weiter Fußball spielen, werden wir sang- und klanglos absteigen\"",
-      "source": "kicker",
-      "sentiment": 0
+      "title": "Bayer Leverkusen: Schick erreicht 100 Tore in Bundesliga – 9. Legionär",
+      "source": "transfermarkt",
+      "sentiment": 0.5
     },
     {
-      "title": "Hoeneß über Kimmich: \"Jeder darf mal einen Fehler machen\"",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Dinkci: \"Ohne die Jungs hätte ich wahrscheinlich schon ein Burnout\"",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Eberl öffnet die Tür für Winter-Neuzugänge",
-      "source": "kicker",
+      "title": "Schalke: Kritik an Trainer Miron Muslic wächst – „Letzte Patrone“",
+      "source": "transfermarkt",
       "sentiment": -0.5
     },
     {
-      "title": "\"Chapeau, sensationell\": Götze schwärmt von Frankfurts neuem Rechtsverteidiger Knauff",
-      "source": "kicker",
+      "title": "Hertha BSC glaubt an Coup beim FC Bayern – Kompany gibt Comeback-Updates",
+      "source": "transfermarkt",
+      "sentiment": 0.55
+    },
+    {
+      "title": "Matanovic und Haaland: Bundesliga prägt Kopfball-Ranking",
+      "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\"",
-      "source": "kicker",
-      "sentiment": -0.3
+      "title": "Seit acht Spielen ohne Sieg: Vizemeister Sturm Graz entlässt Trainer Ingolitsch",
+      "source": "transfermarkt",
+      "sentiment": 0.55
     },
     {
-      "title": "Vuskovic: Auf Anhieb ein Bessermacher",
-      "source": "kicker",
+      "title": "Bayer Leverkusen: Maza verlängert ohne Ausstiegsklausel",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Thorup startet bei Union Berlin: „Bin ein Winner“ – Gewann Titel in Dänemark und Ägypten",
+      "source": "transfermarkt",
       "sentiment": 0.6
     },
     {
-      "title": "\"Es sind verpasste Chancen\": Hoeneß' Zwischenbilanz fällt geteilt aus",
+      "title": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\"",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Erfolgreich umgeschult: Schusters Anteil an Iriés Aufschwung",
+      "title": "Bundesliga-Tabelle sorgt für Novum",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "\"Spieler mit dem Training nicht einverstanden\": Warum Lustrinelli gehen muss",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wer überträgt BVB gegen Bayer 04 Leverkusen heute live im TV & Stream?",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
+      "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
       "source": "kicker",
       "sentiment": 0.4
+    },
+    {
+      "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Paderborns Tigges bestätigt \"krasse Ansage\" mit \"qualitativ hochwertigen Momenten\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "\"Die Suche nach guten Nachrichten beim FC Bayern geht erst mal weiter\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wie der \"Spielerentwickler\" Kompany die Misere nutzen kann",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Leitl blickt auf Bayern-Zeit zurück: \"War zu schlecht, um da mitzuhalten\"",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Kompanys Comeback-Ranking - Olise-Entscheidung am Nachmittag",
+      "source": "kicker",
+      "sentiment": 0.6
     },
     {
       "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
@@ -126,29 +111,44 @@
       "sentiment": 0
     },
     {
-      "title": "Wagner lobt Bülter: \"Hoffe, dass das Knotenlöser sind\"",
+      "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schick knackt die 100 und bremst: \"Es läuft sehr gut, aber ...\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Gruber und Amiri - der Durchbruch für zwei Mainzer Chefs?",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Paderborner und Kölner Overload: Die kicker-Elf des 11. Spieltags",
       "source": "kicker",
       "sentiment": 0.6
     },
     {
-      "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
+      "title": "Kovac hadert: \"Entscheidender Punkt war das nicht gegebene Abseitstor\"",
       "source": "kicker",
-      "sentiment": 0.5
+      "sentiment": 0
     },
     {
-      "title": "Stiller und Demirovic wissen: Dem VfB \"fehlt das gewisse Etwas\"",
-      "source": "kicker",
-      "sentiment": -0.13
-    },
-    {
-      "title": "Kettemann über Marino: \"Keine Ahnung, wie es ihm gerade gehen muss\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Muslic mit knallharten Worten: \"Es ist eine Schande\"",
+      "title": "Dortmunds deutliche Schiedsrichter-Kritik: \"Zwei Fehlentscheidungen Minimum\"",
       "source": "kicker",
       "sentiment": -0.4
+    },
+    {
+      "title": "\"Manchmal rächt es sich eben\": Die Gründe für die BVB-Niederlage",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ilzer: \"Kurioseste erste Halbzeit meiner Karriere\"",
+      "source": "kicker",
+      "sentiment": 0
     }
   ]
 }
