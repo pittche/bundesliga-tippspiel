@@ -1,6 +1,136 @@
 {
   "news": [
     {
+      "title": "Regionalliga-Reform: Verbands-Trio reicht Antrag für „22/5“- Modell ein",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern: DFB sperrt Joshua Kimmich nach Tätlichkeit gegen HSV",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Kuriosum in Serie A: Erstmals kein italienischer Torschütze – Trend erkennbar?",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Mainz 05 muss lange auf Potulski verzichten – Schwere Verletzung",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Man United trennt sich von Sportdirektor Wilcox – Bosse halten Umbau der Führung für nötig",
+      "source": "transfermarkt",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Hertha BSC: Brekalo „hätte fast zu jedem Topverein in Europa gehen können“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Marktwerte Katar: Minus für zahlreiche Stars um Ex-DFB-Profi Draxler",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Schalke 04 wirbt um Kopenhagens Clem – Spieler liebäugelt mit FCK-Verbleib",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Holstein Kiel wirft den 1. FC Köln aus dem DFB-Pokal – Stuttgart siegt gegen Dresden",
+      "source": "transfermarkt",
+      "sentiment": -0.12
+    },
+    {
+      "title": "Borussia Mönchengladbach scheitert im DFB-Pokal an Darmstadt 98, FC Bayern locker weiter",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Nicht würdig\": Verbale Ohrfeigen nach Kölner Blamage in Kiel",
+      "source": "kicker",
+      "sentiment": -0.55
+    },
+    {
+      "title": "Schwere Muskelverletzung: Mainz muss lange auf Potulski verzichten",
+      "source": "kicker",
+      "sentiment": -0.45
+    },
+    {
+      "title": "Ist die Drei-Spiele-Sperre für Kimmich angemessen?",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Rote SGE-Zahlen: Was passierte mit der halben Milliarde aus Krösches Spielerverkäufen?",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Comeback in der U 19: Drei Gründe, warum Eichhorn bei Bayer noch warten muss",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Nach medizinischem Notfall: BVB-Fan verstorben",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Das muss eine Waffe sein\": Wo Matanovic gleichauf mit Haaland ist",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Erneuter Rückschlag: Karetsas fehlt dem BVB mindestens im Pokal",
+      "source": "kicker",
+      "sentiment": -0.35
+    },
+    {
+      "title": "Heute vor drei Jahren: Heuer Fernandes' absurdes Eigentor im Stadtderby",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hitzige Debatte in Mainz - und ein ungehörter Appell gegen die Spaltung",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Der kurioseste Platzverweis der Bundesliga?",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hoffenheimer Nickerchen und Nackenschläge",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Umfrage: Gehört Pyrotechnik für dich zur Fankultur?",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "U17-WM: 268 Tore, Spaniens Rekordlauf und Überraschungen",
       "source": "transfermarkt",
       "sentiment": 0.6
@@ -19,136 +149,6 @@
       "title": "Bayer Leverkusen: Schick erreicht 100 Tore in Bundesliga – 9. Legionär",
       "source": "transfermarkt",
       "sentiment": 0.5
-    },
-    {
-      "title": "Schalke: Kritik an Trainer Miron Muslic wächst – „Letzte Patrone“",
-      "source": "transfermarkt",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Hertha BSC glaubt an Coup beim FC Bayern – Kompany gibt Comeback-Updates",
-      "source": "transfermarkt",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Matanovic und Haaland: Bundesliga prägt Kopfball-Ranking",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Seit acht Spielen ohne Sieg: Vizemeister Sturm Graz entlässt Trainer Ingolitsch",
-      "source": "transfermarkt",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Bayer Leverkusen: Maza verlängert ohne Ausstiegsklausel",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Thorup startet bei Union Berlin: „Bin ein Winner“ – Gewann Titel in Dänemark und Ägypten",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Bundesliga-Tabelle sorgt für Novum",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Paderborns Tigges bestätigt \"krasse Ansage\" mit \"qualitativ hochwertigen Momenten\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "\"Die Suche nach guten Nachrichten beim FC Bayern geht erst mal weiter\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wie der \"Spielerentwickler\" Kompany die Misere nutzen kann",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Leitl blickt auf Bayern-Zeit zurück: \"War zu schlecht, um da mitzuhalten\"",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Kompanys Comeback-Ranking - Olise-Entscheidung am Nachmittag",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schick knackt die 100 und bremst: \"Es läuft sehr gut, aber ...\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Gruber und Amiri - der Durchbruch für zwei Mainzer Chefs?",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Paderborner und Kölner Overload: Die kicker-Elf des 11. Spieltags",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Kovac hadert: \"Entscheidender Punkt war das nicht gegebene Abseitstor\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Dortmunds deutliche Schiedsrichter-Kritik: \"Zwei Fehlentscheidungen Minimum\"",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "\"Manchmal rächt es sich eben\": Die Gründe für die BVB-Niederlage",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Ilzer: \"Kurioseste erste Halbzeit meiner Karriere\"",
-      "source": "kicker",
-      "sentiment": 0
     }
   ]
 }
