@@ -1,6 +1,146 @@
 {
   "news": [
     {
+      "title": "Schalke-Krise: Aussprache zwischen Muslic & Kapitänen – Das sagt Karaman",
+      "source": "transfermarkt",
+      "sentiment": -0.55
+    },
+    {
+      "title": "VfB Stuttgart bis Jahresende ohne Chabot – Jeltsch wackelt",
+      "source": "transfermarkt",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Toni Leistner wird Sportlicher Leiter bei Chemie Leipzig",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern ficht Sperre für Kimmich an – Rot gegen den HSV",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Chatzialexiou startet bei Eintracht Frankfurt: So plant der neue Sportvorstand",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Flamengo: Jorginho beim Copa-Libertadores-Halbfinale positiv getestet",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "DFB-Pokal: SC Freiburg wird Favoritenrolle beim 1. FC Kaiserslautern gerecht",
+      "source": "transfermarkt",
+      "sentiment": 0.05
+    },
+    {
+      "title": "RB Leipzig wirft Bayer Leverkusen aus DFB-Pokal",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Auch Rüdiger trifft: Real Madrid feiert souveränen Sieg in San Sebastián",
+      "source": "transfermarkt",
+      "sentiment": 0.13
+    },
+    {
+      "title": "DFB-Pokal: Eintracht Frankfurt wirft BVB raus – FC Augsburg dreht Partie",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Die Causa Füllkrug: Bremen steht mit West Ham im \"losen Kontakt\"",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "El Khannouss: Die Rückkehr des Stuttgarter Spaßfußballers",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Kettemann stolz auf Leistungen: \"Haben das ausgekostet\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Chatzialexiou: \"Klare Vorstellung, wie man eine Eintracht-DNA ausbauen kann\"",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Chatzialexious Plädoyer gegen Hotelzimmer und für mehr Eintracht-Verbundenheit",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Umstellung im Ärzteteam: Gladbach holt Kilian Müller-Wohlfahrt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Dreistündiger Schalker Krisengipfel - Kapitäne demonstrieren Geschlossenheit",
+      "source": "kicker",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Nach Bayern-Einspruch: DFB lässt Kimmich noch zappeln",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Die Liga rechnet mit klarem \"Pro 50+1\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ulreich: \"Mir war es ein bisschen unangenehm\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schwerer Schlag für Stuttgart: Kalenderjahr für Chabot gelaufen",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Bemerkenswertes Interview zu dritt: \"Ich konnte zwei Tage nicht schlafen\"",
+      "source": "kicker",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Lichtblick vor dem Derby: Becker zurück im Schalker Mannschaftstraining",
+      "source": "kicker",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Daghim: Tempo allein ist nicht genug",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Nilsson erklärt sich nach folgenschwerem Foul an Urbig",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Urbig erleidet Schädelprellung",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Ulreich: \"Vom Stürmer ein Unding, so reinzugehen\"",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "\"Energiebündel\" Tietz ist auch als zweite Wahl die Nummer 1",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Regionalliga-Reform: Verbands-Trio reicht Antrag für „22/5“- Modell ein",
       "source": "transfermarkt",
       "sentiment": 0
@@ -9,146 +149,6 @@
       "title": "FC Bayern: DFB sperrt Joshua Kimmich nach Tätlichkeit gegen HSV",
       "source": "transfermarkt",
       "sentiment": 0
-    },
-    {
-      "title": "Kuriosum in Serie A: Erstmals kein italienischer Torschütze – Trend erkennbar?",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Mainz 05 muss lange auf Potulski verzichten – Schwere Verletzung",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Man United trennt sich von Sportdirektor Wilcox – Bosse halten Umbau der Führung für nötig",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Hertha BSC: Brekalo „hätte fast zu jedem Topverein in Europa gehen können“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Marktwerte Katar: Minus für zahlreiche Stars um Ex-DFB-Profi Draxler",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Schalke 04 wirbt um Kopenhagens Clem – Spieler liebäugelt mit FCK-Verbleib",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Holstein Kiel wirft den 1. FC Köln aus dem DFB-Pokal – Stuttgart siegt gegen Dresden",
-      "source": "transfermarkt",
-      "sentiment": -0.12
-    },
-    {
-      "title": "Borussia Mönchengladbach scheitert im DFB-Pokal an Darmstadt 98, FC Bayern locker weiter",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Nicht würdig\": Verbale Ohrfeigen nach Kölner Blamage in Kiel",
-      "source": "kicker",
-      "sentiment": -0.55
-    },
-    {
-      "title": "Schwere Muskelverletzung: Mainz muss lange auf Potulski verzichten",
-      "source": "kicker",
-      "sentiment": -0.45
-    },
-    {
-      "title": "Ist die Drei-Spiele-Sperre für Kimmich angemessen?",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Rote SGE-Zahlen: Was passierte mit der halben Milliarde aus Krösches Spielerverkäufen?",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Comeback in der U 19: Drei Gründe, warum Eichhorn bei Bayer noch warten muss",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Nach medizinischem Notfall: BVB-Fan verstorben",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Das muss eine Waffe sein\": Wo Matanovic gleichauf mit Haaland ist",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Erneuter Rückschlag: Karetsas fehlt dem BVB mindestens im Pokal",
-      "source": "kicker",
-      "sentiment": -0.35
-    },
-    {
-      "title": "Heute vor drei Jahren: Heuer Fernandes' absurdes Eigentor im Stadtderby",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hitzige Debatte in Mainz - und ein ungehörter Appell gegen die Spaltung",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Der kurioseste Platzverweis der Bundesliga?",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hoffenheimer Nickerchen und Nackenschläge",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Umfrage: Gehört Pyrotechnik für dich zur Fankultur?",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "U17-WM: 268 Tore, Spaniens Rekordlauf und Überraschungen",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Elf des 11. Bundesliga-Spieltages: Marino & Bülter räumen ab – Vuskovic dabei",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "RB Leipzig: Benjamin Henrichs kämpft und will mehr spielen",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayer Leverkusen: Schick erreicht 100 Tore in Bundesliga – 9. Legionär",
-      "source": "transfermarkt",
-      "sentiment": 0.5
     }
   ]
 }
