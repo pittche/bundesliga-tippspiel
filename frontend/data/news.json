@@ -1,154 +1,154 @@
 {
   "news": [
     {
-      "title": "Schalke-Krise: Aussprache zwischen Muslic & Kapitänen – Das sagt Karaman",
-      "source": "transfermarkt",
-      "sentiment": -0.55
-    },
-    {
-      "title": "VfB Stuttgart bis Jahresende ohne Chabot – Jeltsch wackelt",
-      "source": "transfermarkt",
-      "sentiment": -0.6
-    },
-    {
-      "title": "Toni Leistner wird Sportlicher Leiter bei Chemie Leipzig",
+      "title": "Stars um Gündogan & Drogba kritisieren Infantino und FIFA",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "FC Bayern ficht Sperre für Kimmich an – Rot gegen den HSV",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Chatzialexiou startet bei Eintracht Frankfurt: So plant der neue Sportvorstand",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Flamengo: Jorginho beim Copa-Libertadores-Halbfinale positiv getestet",
+      "title": "3. Liga: Ex-DFB-Junior Noel Atom unterschreibt beim 1. FC Saarbrücken",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "DFB-Pokal: SC Freiburg wird Favoritenrolle beim 1. FC Kaiserslautern gerecht",
-      "source": "transfermarkt",
-      "sentiment": 0.05
-    },
-    {
-      "title": "RB Leipzig wirft Bayer Leverkusen aus DFB-Pokal",
+      "title": "Komplizierteste EM-Auslosung der Geschichte: Warum DFB-Team in 2 Gruppen landet",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Auch Rüdiger trifft: Real Madrid feiert souveränen Sieg in San Sebastián",
-      "source": "transfermarkt",
-      "sentiment": 0.13
-    },
-    {
-      "title": "DFB-Pokal: Eintracht Frankfurt wirft BVB raus – FC Augsburg dreht Partie",
+      "title": "FC Barcelona bis Jahresende ohne Lamine Yamal – Gegen Atlético ausgewechselt",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Die Causa Füllkrug: Bremen steht mit West Ham im \"losen Kontakt\"",
-      "source": "kicker",
-      "sentiment": 0.6
+      "title": "Bundesliga sucht bis Mai Lösung in 50+1-Problematik – 30 von 36 Klubs stimmten dafür",
+      "source": "transfermarkt",
+      "sentiment": 0
     },
     {
-      "title": "El Khannouss: Die Rückkehr des Stuttgarter Spaßfußballers",
-      "source": "kicker",
-      "sentiment": 0.4
+      "title": "Eintracht Frankfurt: Burkardt & Ebnoutalib unter Europas Top-Sturmduos",
+      "source": "transfermarkt",
+      "sentiment": 0
     },
     {
-      "title": "Kettemann stolz auf Leistungen: \"Haben das ausgekostet\"",
+      "title": "Costly tippt 12. Bundesliga-Spieltag: Schalke entgeht Debakel im Revierderby gegen BVB",
+      "source": "transfermarkt",
+      "sentiment": -0.25
+    },
+    {
+      "title": "40 Siege in 46 Spielen: So dominiert Fariolis Porto die Liga Portugal",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Marktwerte Ligue 2: Nur ein Torwart vor U21-Nationalspieler Hülsmann",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Wie Mantl über Umwege in Schottland landete – Torhüter erlebte Hype und Schattenseiten",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Vier Minuten, die in die Bundesliga-Geschichte eingingen",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Chatzialexiou: \"Klare Vorstellung, wie man eine Eintracht-DNA ausbauen kann\"",
+      "title": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Chatzialexious Plädoyer gegen Hotelzimmer und für mehr Eintracht-Verbundenheit",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Umstellung im Ärzteteam: Gladbach holt Kilian Müller-Wohlfahrt",
+      "title": "Fährmann über Revierderby: \"Kann die ganze Schalker Saison retten\"",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Dreistündiger Schalker Krisengipfel - Kapitäne demonstrieren Geschlossenheit",
-      "source": "kicker",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Nach Bayern-Einspruch: DFB lässt Kimmich noch zappeln",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Die Liga rechnet mit klarem \"Pro 50+1\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Ulreich: \"Mir war es ein bisschen unangenehm\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schwerer Schlag für Stuttgart: Kalenderjahr für Chabot gelaufen",
+      "title": "\"Weiser kann einer der besten Spieler in der Bundesliga sein\"",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Bemerkenswertes Interview zu dritt: \"Ich konnte zwei Tage nicht schlafen\"",
-      "source": "kicker",
-      "sentiment": -0.6
-    },
-    {
-      "title": "Lichtblick vor dem Derby: Becker zurück im Schalker Mannschaftstraining",
-      "source": "kicker",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Daghim: Tempo allein ist nicht genug",
+      "title": "FC Bayern will Union-Juwel Güther verpflichten",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Nilsson erklärt sich nach folgenschwerem Foul an Urbig",
+      "title": "Urbig zu Neuer-Vergleichen: \"Will meine eigene Identität entwickeln\"",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Urbig erleidet Schädelprellung",
+      "title": "Das Thema Tresoldi - und die Perspektive beim FC Bayern",
       "source": "kicker",
-      "sentiment": 0.6
+      "sentiment": 0
     },
     {
-      "title": "Ulreich: \"Vom Stürmer ein Unding, so reinzugehen\"",
+      "title": "Blessin: Aus im Pokal \"kotzt mich an\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Mehr Druck geht nicht: Die große Derby-Vorschau zu Schalke gegen BVB",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Blessin: \"Das Kind ist in den Brunnen gefallen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Revierderby auf Schalke: Wie geht's aus?",
+      "source": "kicker",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Polzin ist krank - Vuskovic wohl fit, Fabio Vieira vor Startelf-Comeback",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Thiounes Wunschzettel zu Weihnachten: \"Der Name steht drauf\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "50+1-Debatte: Mehrheit der Profiklubs folgt Liga-Vorschlag",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Thorup beschwört den Teamgeist: \"Für mich ist die Mannschaft der Star\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Das Bundesliga-Quiz zum 12. Spieltag",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Michel: \"Ich kann vielen Mannschaften helfen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kompany lobt Ulreich: \"Das sehen die anderen nicht\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kompany lässt nur eine Sache offen: Update zu Bayerns Verletzten",
       "source": "kicker",
       "sentiment": -0.4
     },
     {
-      "title": "\"Energiebündel\" Tietz ist auch als zweite Wahl die Nummer 1",
+      "title": "Freund zu Einspruch gegen Kimmich-Sperre: \"Hoffen, dass die Vernunft siegt\"",
       "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Regionalliga-Reform: Verbands-Trio reicht Antrag für „22/5“- Modell ein",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern: DFB sperrt Joshua Kimmich nach Tätlichkeit gegen HSV",
-      "source": "transfermarkt",
-      "sentiment": 0
+      "sentiment": 0.5
     }
   ]
 }
