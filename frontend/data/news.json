@@ -1,152 +1,152 @@
 {
   "news": [
     {
-      "title": "U17-WM: Salinas führt Argentinien weiter – Spanien mit neuem Torrekord",
+      "title": "SC Freiburg wohl bis Jahresende ohne Nationalspieler Scherhant – Hoffnung bei Beste",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Manchester United schlägt Coventry nach Fanprotesten – Blitzstart von Cunha",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Cottbus gewinnt Aufsteigerduell gegen Osnabrück – Stille Nullnummer in Bielefeld",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "FC Bayern: Eberl dämpft Erwartungen an Winter-Transfers",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Ulreich rettet Sieg gegen SC Paderborn: FC Bayern macht BVB Druck",
+      "title": "Eintracht Frankfurt feiert dank Chaïbi Heimsieg gegen Werder Bremen",
       "source": "transfermarkt",
       "sentiment": 0.5
     },
     {
-      "title": "Tornike Kvaratskhelia: Warum der FC Bayern den Bruder vom PSG-Star will",
+      "title": "Hannover 96 beendet 100-Punkte-Traum von Hertha BSC in letzter Sekunde",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Emotionaler Ulreich: „Wer meine Geschichte kennt“ – Eberl stellt sich vor Karl",
+      "title": "Maki Kitahara: Jüngster Japan-Profi träumt von Spanien und WM",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Endrick will zu AC Milan – Real Madrid erteilt Wechselverbot",
+      "title": "Hannover 96 - Weinkaufs Karriere-Highlight: „Haue die Dinger nur im Training so rein“",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Newcastle United verlängert mit Kapitän Burn – Auch unter Jaissle gesetzt",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "RB Leipzig will wieder eine 2. Mannschaft: „Übergang in den Männerfußball verbessern“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Perfekte Kieler Woche bringt KSC-Coach Senft in Bedrängnis – Bochum gewinnt 3:1 in Nürnberg",
+      "title": "Manchester United Trainer Pochettino kommentiert Fanproteste",
       "source": "transfermarkt",
       "sentiment": 0.5
     },
     {
-      "title": "LIVE! Thorup-Debüt gegen HSV - Schick und Gregoritsch auf der Bank - Wie reagiert Köln nach Pokal-Aus?",
-      "source": "kicker",
+      "title": "Borussia Mönchengladbach: Blessin wütet, Mohya auf Wirtz’ Spuren, Transfer-Update",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Eintracht Frankfurt: Koch muss operiert werden – Hütter räumt Fehler ein",
+      "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Ein Klub seit 16 Jahren sieglos: Die aktuellen Angstgegner der Bundesligisten",
-      "source": "kicker",
+      "title": "HSV beobachtet Odenses Angreifer Topi Keskinen – Arps Offensivkollege",
+      "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "RB Leipzig bekommt wieder eine zweite Mannschaft",
+      "title": "LIVE! Sylla stürmt für Schalke - Dortmund ohne Svensson und Ryerson",
       "source": "kicker",
-      "sentiment": 0.4
+      "sentiment": 0.1
     },
     {
-      "title": "Chancenlos im Derby? Fünf Fakten, die Schalke Mut machen",
-      "source": "kicker",
-      "sentiment": 0.13
-    },
-    {
-      "title": "Ein Skorpion-Kick für die Ewigkeit: Als Lazaro Leverkusen zum Staunen brachte",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Clever oder unfair? Als Hitz den Elfmeterpunkt bearbeitete",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Stuttgarts Ende einer \"endlos langen Woche\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Asamoah: \"Der Hass war voll gegen mich, ich hab's geliebt\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"War nicht schwer\": Als Lehmann im Derby gegen den BVB traf",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "5:0 zum fünften Titel: Schalkes historischer Pokalsieg",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Wer überträgt Eintracht Frankfurt gegen Werder Bremen heute live im TV und Stream?",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Drama pur: Als Wirtz das Eröffnungsspiel in der 101. Minute entschied",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Willenborgs Münze streikt: Als Baumann die Platzwahl entschied",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Zweimal sechs Monate: Die außergewöhnlichsten Sperren in der Bundesliga",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kompany springt Kettemann zur Seite: \"Bin kein Fan von dieser Frage\"",
+      "title": "Castaneda liefert Rekordwerte ab - aber Paderborn sorgt sich um Leistungsträger Curda",
       "source": "kicker",
       "sentiment": -0.4
     },
     {
-      "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
-      "source": "kicker",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Kompany feiert Ulreich: \"Der Luxus, den wir haben\"",
+      "title": "Einer kam erst in der 72. Minute: Wer wie Schick mindestens dreimal als Joker traf",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Emotionaler Ulreich: \"Ich hatte heute einen zweiten Mann im Tor\"",
+      "title": "\"Seit Längerem geplanter Eingriff\" notwendig: Koch fehlt der Eintracht bis Jahresende",
       "source": "kicker",
-      "sentiment": 0.5
+      "sentiment": -0.4
     },
     {
-      "title": "\"Das erlebt man hier normalerweise bei Spielen gegen Real oder PSG\"",
+      "title": "Baumann lobt und fordert: \"Das muss die Basis sein\"",
+      "source": "kicker",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Baumann jetzt allein auf Platz 3: Die Rekordkeeper der Bundesliga",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Muslic zollt BVB Respekt und spricht über \"Vorbild\" Kovac",
+      "title": "Karius gegen alle? Was du vor dem Revierderby wissen musst",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Es wird sicher noch mal passieren\": Friedl auf Eigentor-Rekordkurs",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Vor Weinkauf: Fünf außergewöhnliche Torwart-Tore der Bundesliga-Geschichte",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Das \"fragile Gebilde\" BVB: \"Sofort wird alles in Frage gestellt\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ginge es nur um Standards, könnte Augsburg Meister werden",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Heute vor 21 Jahren: Der peinlichste Kopfstoß der Bundesliga-Geschichte",
+      "source": "kicker",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Als Lehmann im Revierderby auf Amoroso losging und vom Platz flog",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Thorup-Debüt und Güther-Gerüchte: Unions Lage nach der bitteren HSV-Niederlage",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wer überträgt FC Schalke 04 gegen den BVB heute live im TV und Stream?",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Hütter von Koch beeindruckt: \"Was er geleistet hat, ist unfassbar\"",
+      "source": "kicker",
+      "sentiment": 0.05
+    },
+    {
+      "title": "Die Nummer 6 des FC Bayern, die quer in der Luft stand",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Gladbach-Coach Blessin: \"Ohne als schlechter Verlierer dazustehen, ...\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Werden sonst Schwierigkeiten haben\": Thorup fordert mehr Offensivpower",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Gladbach-Coach Blessin mit knallharter Ansage an die Bank-Spieler",
       "source": "kicker",
       "sentiment": 0
     }
