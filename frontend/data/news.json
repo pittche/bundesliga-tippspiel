@@ -1,152 +1,152 @@
 {
   "news": [
     {
-      "title": "SC Freiburg wohl bis Jahresende ohne Nationalspieler Scherhant – Hoffnung bei Beste",
+      "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
       "source": "transfermarkt",
-      "sentiment": -0.4
+      "sentiment": 0.4
     },
     {
-      "title": "Manchester United schlägt Coventry nach Fanprotesten – Blitzstart von Cunha",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Eintracht Frankfurt feiert dank Chaïbi Heimsieg gegen Werder Bremen",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Hannover 96 beendet 100-Punkte-Traum von Hertha BSC in letzter Sekunde",
+      "title": "VfL Wolfsburg: Trainer Strobl erhält Rückendeckung nach nächster Niederlage",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Maki Kitahara: Jüngster Japan-Profi träumt von Spanien und WM",
+      "title": "Elf des 12. Spieltages: Schick und Futkeu ragen heraus – Ulreich macht es wie im März",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Hannover 96 - Weinkaufs Karriere-Highlight: „Haue die Dinger nur im Training so rein“",
+      "title": "Rangers-Torjäger Naderi verdreifacht Marktwert: „Bestätigung für Teamleistung und meine Arbeit“",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Manchester United Trainer Pochettino kommentiert Fanproteste",
+      "title": "FC Bayern: Ulreich vor Königsklassen-Comeback – Urbig weiter fraglich",
       "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Borussia Mönchengladbach: Blessin wütet, Mohya auf Wirtz’ Spuren, Transfer-Update",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Eintracht Frankfurt: Koch muss operiert werden – Hütter räumt Fehler ein",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "HSV beobachtet Odenses Angreifer Topi Keskinen – Arps Offensivkollege",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "LIVE! Sylla stürmt für Schalke - Dortmund ohne Svensson und Ryerson",
-      "source": "kicker",
       "sentiment": 0.1
     },
     {
-      "title": "Castaneda liefert Rekordwerte ab - aber Paderborn sorgt sich um Leistungsträger Curda",
+      "title": "Marktwerte Schottland: Naderi und DFB-Spieler Baur unter größten Gewinnern",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "3. Liga: Waldhof Mannheim trennt sich von Trainer Mota – Auch Zuber & Schober raus?",
+      "source": "transfermarkt",
+      "sentiment": -0.85
+    },
+    {
+      "title": "DFB-Team: Klopp winkt Liverpool-Rückkehr – EM-Qualifikation startet in Ferne",
+      "source": "transfermarkt",
+      "sentiment": 0.53
+    },
+    {
+      "title": "Wer vom Skandal bei Manchester City wusste: Zahlungen an Mancini und Touré",
+      "source": "transfermarkt",
+      "sentiment": -0.8
+    },
+    {
+      "title": "Hertha BSC bindet Torhüter Marius Gersbeck nach Gerücht um Kauã Santos",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Antwerpen trennt sich von Compper - Holt Freiburg Ben Farhat schon im Winter?",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Verstärkung für Gladbach: Schröders Kriterien bei der Suche",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "SCP-Kapitän wieder wichtig: Götze empfiehlt sich für weitere Startelf-Einsätze",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kabak, Rots, Burger, Hranac: Neue Optionen für Ilzer",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
       "source": "kicker",
       "sentiment": -0.4
     },
     {
-      "title": "Einer kam erst in der 72. Minute: Wer wie Schick mindestens dreimal als Joker traf",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Seit Längerem geplanter Eingriff\" notwendig: Koch fehlt der Eintracht bis Jahresende",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Baumann lobt und fordert: \"Das muss die Basis sein\"",
-      "source": "kicker",
-      "sentiment": -0.6
-    },
-    {
-      "title": "Baumann jetzt allein auf Platz 3: Die Rekordkeeper der Bundesliga",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Karius gegen alle? Was du vor dem Revierderby wissen musst",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Es wird sicher noch mal passieren\": Friedl auf Eigentor-Rekordkurs",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Vor Weinkauf: Fünf außergewöhnliche Torwart-Tore der Bundesliga-Geschichte",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Das \"fragile Gebilde\" BVB: \"Sofort wird alles in Frage gestellt\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Ginge es nur um Standards, könnte Augsburg Meister werden",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Heute vor 21 Jahren: Der peinlichste Kopfstoß der Bundesliga-Geschichte",
-      "source": "kicker",
-      "sentiment": -0.6
-    },
-    {
-      "title": "Als Lehmann im Revierderby auf Amoroso losging und vom Platz flog",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Thorup-Debüt und Güther-Gerüchte: Unions Lage nach der bitteren HSV-Niederlage",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wer überträgt FC Schalke 04 gegen den BVB heute live im TV und Stream?",
+      "title": "In Badelatschen auf den Großglockner: Wie Hütter in Frankfurt Großes vollbringt",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Hütter von Koch beeindruckt: \"Was er geleistet hat, ist unfassbar\"",
+      "title": "Rettig offenbart Musiala-Vorfall während der WM und attackiert Bayern-Bosse",
       "source": "kicker",
-      "sentiment": 0.05
+      "sentiment": -0.45
     },
     {
-      "title": "Die Nummer 6 des FC Bayern, die quer in der Luft stand",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Gladbach-Coach Blessin: \"Ohne als schlechter Verlierer dazustehen, ...\"",
+      "title": "\"Geburtstag, zwei Tore, drei Punkte\": Futkeu hat Wagners frühen Hinweis genutzt",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "\"Werden sonst Schwierigkeiten haben\": Thorup fordert mehr Offensivpower",
+      "title": "Als die Nummer 7 ganz Gelsenkirchen verzauberte",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Gladbach-Coach Blessin mit knallharter Ansage an die Bank-Spieler",
+      "title": "Kovac über personelle Ausfälle: \"Ein sehr merkwürdiges Spiel\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Hoeneß: \"Nicht das Gefühl, dass wir uns die Dinge zu schön reden\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Top-Joker, Mainzer Trio und Retter Ulreich: Die kicker-Elf des 12. Spieltags",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Drecksarbeit mit einem Lächeln\": Martel sorgt für Saisonrekord",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kovac stärkt seine Mannschaft: \"Viel Glück ist auch Können\"",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Muslic: \"Ich leide genauso wie sehr, sehr viele Schalker\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Undav steht intern in der Kritik: \"Es prasselt viel auf mich ein\"",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Leipzigs Problem: Hinten nicht ganz dicht",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wo Thorup aktuell besonders gefragt ist",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hoeneß: \"Das werde ich ganz sicher nicht tun\"",
+      "source": "kicker",
+      "sentiment": -0.2
+    },
+    {
+      "title": "\"Wir sind keine Mülleimer\": Muslic wird nach Becherwurf gegen Kovac deutlich",
       "source": "kicker",
       "sentiment": 0
     }
