@@ -1,6 +1,126 @@
 {
   "news": [
     {
+      "title": "Eintracht Frankfurt: BVB-Preis für Ebnoutalib um 10 Millionen gestiegen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Heimtorflaute: Noch sechs Teams vor Schalke – 66 Minuten zum Bundesliga-Rekord",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "SC Freiburg bestätigt Ben Farhats vorzeitiges KSC-Leihende – Die Gründe",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Marktwerte Dänemark: Janssen springt an Spitze – Arp einer von fünf deutschen Gewinnern",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Paulo Sousa bereut BVB-Abschied und will als Trainer in die Bundesliga",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Arsenal verlängert mit Rice – Steigt als Wertvollster zum Top-Verdiener auf",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Marktwerte Frankreich: Paris Brunner überholt Karim Coulibaly",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Auch Hendriks-Ausfall droht: VfB Stuttgarts Abwehrsituation immer komplizierter",
+      "source": "transfermarkt",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Ex-Werder-Stürmer Ducksch hofft auf Wintertransfer: In Birmingham nur Joker",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Champions-League-Duell gegen Inter: BVB trotzt Kräfteverschleiß",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Linksruck in Köln: Die Zwickmühle mit der Schokoladenseite",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ex-Profi Kraaz rückt in engsten Beraterkreis um Eintracht-Sportvorstand Chatzialexiou",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Leszczynski und Hack zurück in Gladbachs Training - Honorat fehlt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wolf: \"Ich bin mit meiner Saison sehr zufrieden\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schmetgens bei Werder: Nicht mehr nur Standby-Spieler",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Führung erwartet mindestens vier Punkte: Muslic muss jetzt liefern",
+      "source": "kicker",
+      "sentiment": 0.13
+    },
+    {
+      "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Leihabbruch: Freiburg holt Ben Farhat vom KSC \"zurück\"",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Bei Boey bleiben große Zweifel",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Mit und ohne Füllkrug: Die Neuner-Diskrepanz bei Werder",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus",
+      "source": "kicker",
+      "sentiment": 0.26
+    },
+    {
+      "title": "Das Verletzungspech schlägt erneut zu: Weiser wird Werder wochenlang fehlen",
+      "source": "kicker",
+      "sentiment": -0.05
+    },
+    {
+      "title": "\"Ich kenne ihn auch nicht so gut\": Das verrückte Riedl-Debüt beim BVB",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -28,126 +148,6 @@
     {
       "title": "Marktwerte Schottland: Naderi und DFB-Spieler Baur unter größten Gewinnern",
       "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "3. Liga: Waldhof Mannheim trennt sich von Trainer Mota – Auch Zuber & Schober raus?",
-      "source": "transfermarkt",
-      "sentiment": -0.85
-    },
-    {
-      "title": "DFB-Team: Klopp winkt Liverpool-Rückkehr – EM-Qualifikation startet in Ferne",
-      "source": "transfermarkt",
-      "sentiment": 0.53
-    },
-    {
-      "title": "Wer vom Skandal bei Manchester City wusste: Zahlungen an Mancini und Touré",
-      "source": "transfermarkt",
-      "sentiment": -0.8
-    },
-    {
-      "title": "Hertha BSC bindet Torhüter Marius Gersbeck nach Gerücht um Kauã Santos",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Antwerpen trennt sich von Compper - Holt Freiburg Ben Farhat schon im Winter?",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Verstärkung für Gladbach: Schröders Kriterien bei der Suche",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "SCP-Kapitän wieder wichtig: Götze empfiehlt sich für weitere Startelf-Einsätze",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kabak, Rots, Burger, Hranac: Neue Optionen für Ilzer",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "In Badelatschen auf den Großglockner: Wie Hütter in Frankfurt Großes vollbringt",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Rettig offenbart Musiala-Vorfall während der WM und attackiert Bayern-Bosse",
-      "source": "kicker",
-      "sentiment": -0.45
-    },
-    {
-      "title": "\"Geburtstag, zwei Tore, drei Punkte\": Futkeu hat Wagners frühen Hinweis genutzt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Als die Nummer 7 ganz Gelsenkirchen verzauberte",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kovac über personelle Ausfälle: \"Ein sehr merkwürdiges Spiel\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Hoeneß: \"Nicht das Gefühl, dass wir uns die Dinge zu schön reden\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Top-Joker, Mainzer Trio und Retter Ulreich: Die kicker-Elf des 12. Spieltags",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Drecksarbeit mit einem Lächeln\": Martel sorgt für Saisonrekord",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kovac stärkt seine Mannschaft: \"Viel Glück ist auch Können\"",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Muslic: \"Ich leide genauso wie sehr, sehr viele Schalker\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Undav steht intern in der Kritik: \"Es prasselt viel auf mich ein\"",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Leipzigs Problem: Hinten nicht ganz dicht",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wo Thorup aktuell besonders gefragt ist",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hoeneß: \"Das werde ich ganz sicher nicht tun\"",
-      "source": "kicker",
-      "sentiment": -0.2
-    },
-    {
-      "title": "\"Wir sind keine Mülleimer\": Muslic wird nach Becherwurf gegen Kovac deutlich",
-      "source": "kicker",
       "sentiment": 0
     }
   ]
