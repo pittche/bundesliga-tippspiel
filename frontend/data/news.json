@@ -1,152 +1,152 @@
 {
   "news": [
     {
-      "title": "Eintracht Frankfurt: BVB-Preis für Ebnoutalib um 10 Millionen gestiegen",
+      "title": "Fünfter Trainerwechsel 2026: Genclerbirligi trennt sich von Storck",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Heimtorflaute: Noch sechs Teams vor Schalke – 66 Minuten zum Bundesliga-Rekord",
+      "title": "Eriksen verkündet Karriereende – Däne war im Juni erneut auf dem Platz kollabiert",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "SC Freiburg bestätigt Ben Farhats vorzeitiges KSC-Leihende – Die Gründe",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Marktwerte Dänemark: Janssen springt an Spitze – Arp einer von fünf deutschen Gewinnern",
+      "title": "Marktwerte Polen: Regula an Spitze – Deziel Jr. unter größten Gewinnern",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Paulo Sousa bereut BVB-Abschied und will als Trainer in die Bundesliga",
+      "title": "Bayer Leverkusen: Medina bereut Pokal-Ausraster – Wird Sperre reduziert?",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "FC Arsenal verlängert mit Rice – Steigt als Wertvollster zum Top-Verdiener auf",
+      "title": "FC Bayern: Ribéry-Transfer wäre fast gescheitert – „Dann ist Hoeneß explodiert“",
+      "source": "transfermarkt",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Forsberg verlängert bei Red Bull New York: „Ein wichtiger Spieler für diesen Verein“",
       "source": "transfermarkt",
       "sentiment": 0.4
     },
     {
-      "title": "Marktwerte Frankreich: Paris Brunner überholt Karim Coulibaly",
+      "title": "Marktwerte Brasilien: Größtes Minus für Ex-Barça-Profi Vitor Roque",
       "source": "transfermarkt",
       "sentiment": 0.6
     },
     {
-      "title": "Auch Hendriks-Ausfall droht: VfB Stuttgarts Abwehrsituation immer komplizierter",
+      "title": "VfB Stuttgart verlängert Vertrag mit Zukunftshoffnung Yanik Spalt",
       "source": "transfermarkt",
-      "sentiment": -0.5
+      "sentiment": 0.4
     },
     {
-      "title": "Ex-Werder-Stürmer Ducksch hofft auf Wintertransfer: In Birmingham nur Joker",
+      "title": "Bayern-Boss Dreesen reagiert auf Prag-Klatsche: „Die Antwort ist nicht Winter-Transfers“",
       "source": "transfermarkt",
       "sentiment": 0.3
     },
     {
-      "title": "Champions-League-Duell gegen Inter: BVB trotzt Kräfteverschleiß",
+      "title": "BVB verpasst K.o.-Runde der Youth League – FC Bayern & VfB Stuttgart weiter",
       "source": "transfermarkt",
-      "sentiment": 0.5
+      "sentiment": 0
     },
     {
-      "title": "Linksruck in Köln: Die Zwickmühle mit der Schokoladenseite",
+      "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Ex-Profi Kraaz rückt in engsten Beraterkreis um Eintracht-Sportvorstand Chatzialexiou",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Leszczynski und Hack zurück in Gladbachs Training - Honorat fehlt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wolf: \"Ich bin mit meiner Saison sehr zufrieden\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schmetgens bei Werder: Nicht mehr nur Standby-Spieler",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Führung erwartet mindestens vier Punkte: Muslic muss jetzt liefern",
-      "source": "kicker",
-      "sentiment": 0.13
-    },
-    {
-      "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+      "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Leihabbruch: Freiburg holt Ben Farhat vom KSC \"zurück\"",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Bei Boey bleiben große Zweifel",
+      "title": "An diesen neuen Strohhalm klammern sich die Schalker im Jahresendspurt",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
+      "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
       "source": "kicker",
-      "sentiment": 0.6
+      "sentiment": 0.3
     },
     {
-      "title": "Mit und ohne Füllkrug: Die Neuner-Diskrepanz bei Werder",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus",
-      "source": "kicker",
-      "sentiment": 0.26
-    },
-    {
-      "title": "Das Verletzungspech schlägt erneut zu: Weiser wird Werder wochenlang fehlen",
+      "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\"",
       "source": "kicker",
       "sentiment": -0.05
     },
     {
-      "title": "\"Ich kenne ihn auch nicht so gut\": Das verrückte Riedl-Debüt beim BVB",
+      "title": "Aus der Hessenliga in die Bundesliga: Jetzt ruhen die Hoffnungen auf \"Türsteher\" Maluze",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Capaldo: Nothelfer statt Luxus",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Neuer Trainer, neue Hoffnung: Die Dreierkette könnte Querfelds Rettungsanker sein",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "TM-Tipprunde: Costly mit 4 richtigen Tendenzen – Glaubte an Elversbergs Sieg gegen Stuttgart",
-      "source": "transfermarkt",
-      "sentiment": 0.4
+      "title": "Gladbachs Machino: Letzte Chance vor dem Schichtwechsel?",
+      "source": "kicker",
+      "sentiment": -0.3
     },
     {
-      "title": "VfL Wolfsburg: Trainer Strobl erhält Rückendeckung nach nächster Niederlage",
-      "source": "transfermarkt",
+      "title": "Medina: Entschuldigung bei Fans und Team, aber nicht bei Gruda",
+      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Elf des 12. Spieltages: Schick und Futkeu ragen heraus – Ulreich macht es wie im März",
-      "source": "transfermarkt",
+      "title": "Geduldsprobe und Gelassenheit: So läuft das Stage-Comeback",
+      "source": "kicker",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Omari-Ausfall trifft den HSV hart",
+      "source": "kicker",
+      "sentiment": -0.43
+    },
+    {
+      "title": "Nach dem Debakel gegen Slavia: Verspielt Bayern nun auch die Playoffs?",
+      "source": "kicker",
+      "sentiment": -0.8
+    },
+    {
+      "title": "Nur noch zwei vor Grifo: Die 10 meistausgewechselten Spieler der BL-Geschichte",
+      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Rangers-Torjäger Naderi verdreifacht Marktwert: „Bestätigung für Teamleistung und meine Arbeit“",
-      "source": "transfermarkt",
+      "title": "Top 8 für Bayern in weiter Ferne: Simuliere hier den Rest der CL-Ligaphase",
+      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "FC Bayern: Ulreich vor Königsklassen-Comeback – Urbig weiter fraglich",
-      "source": "transfermarkt",
-      "sentiment": 0.1
+      "title": "Die legendärsten neun Minuten der Bundesliga-Geschichte",
+      "source": "kicker",
+      "sentiment": 0
     },
     {
-      "title": "Marktwerte Schottland: Naderi und DFB-Spieler Baur unter größten Gewinnern",
+      "title": "Kimmich: \"Nicht der Moment, sich selbst anzulügen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kompany: \"Wir haben etwas zu lösen, sonst passiert das nicht\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Eintracht Frankfurt: BVB-Preis für Ebnoutalib um 10 Millionen gestiegen",
       "source": "transfermarkt",
       "sentiment": 0
     }
