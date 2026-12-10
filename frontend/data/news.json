@@ -1,6 +1,141 @@
 {
   "news": [
     {
+      "title": "Marktwerte Bundesliga: Olise schreibt Geschichte – BVB auf Level von 2021",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "RB Leipzig: Marktwert von Antonio Nusa klettert auf 70 Millionen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "BVB: Sonderlob für Mane und „Notlösung“ Riedl – Auch Kobel fällt aus",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Werder Bremen strebt Leihe von Quetant an: „Reicht noch nicht“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern: DFB-Sportgericht weist Einspruch von Joshua Kimmich zurück",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "FC Bayern: Olise knackt als 5. Spieler Marktwert-Schallmauer",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "U17-WM-Finale steht: Spanien siegt im Elfmeterschießen, Italien deklassiert Frankreich",
+      "source": "transfermarkt",
+      "sentiment": 0.55
+    },
+    {
+      "title": "DFB und Regionalligen einigen sich auf Kompassmodell – Abstimmung am 18. Dezember",
+      "source": "transfermarkt",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Scholze tippt 13. Bundesliga-Spieltag: Schalke als einziger im Tabellenkeller mit Punkt",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Hoffenheims Asllani schießt Anderlecht ab – Freiburg dreht Partie gegen Panathinaikos",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Blessin-Appell an Schiedsrichter: \"Es geht mir nur um die Fairness\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Künftig auch auf großer Bühne: Exner und Schwermer stehen auf der FIFA-Liste",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hütters Rückkehr nach Gladbach und der letzte Blick zurück: \"Ich würde es anders lösen\"",
+      "source": "kicker",
+      "sentiment": -0.07
+    },
+    {
+      "title": "Wie der BVB die Infektionswelle stoppen will - und wo die Grenzen liegen",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hütter überrascht: \"Die Statistik kannte ich nicht\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Bayern winkt Vereinsrekord: Die längsten Serien ohne Auswärtsniederlage",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Baum erinnert an Alcacer-Tor: \"Gedacht das Stadion bricht zusammen\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "DFB weist Bayerns Einspruch gegen Kimmichs Sperre ab",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Posch in der Achterbahn: Vom Anker zum Wackelkandidaten und zurück",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "\"Nicht zu große Töne spucken\": BVB auf dem Weg zur Herbstmeisterschaft",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Kovac: \"Die Jungs betreiben Raubbau an ihrem Körper\"",
+      "source": "kicker",
+      "sentiment": 0.57
+    },
+    {
+      "title": "\"Ein Generalversagen\": Matthäus zählt Bayern an",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Kobel fehlt dem BVB bis Jahresende",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Heimstärke als Vorbild: Fühlt sich Elversberg bald auch in der Fremde heimisch?",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Aus der eigenen Hälfte: Bremens magische Nummer 10",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Nach dem Curda-Schock: Reagieren ist möglich - auch kompensieren?",
+      "source": "kicker",
+      "sentiment": -0.35
+    },
+    {
+      "title": "Vorwürfe und ein juristisch kniffliger Teil-Rücktritt: Neue Unruhe in Gladbach",
+      "source": "kicker",
+      "sentiment": -0.5
+    },
+    {
       "title": "Fünfter Trainerwechsel 2026: Genclerbirligi trennt sich von Storck",
       "source": "transfermarkt",
       "sentiment": 0
@@ -12,141 +147,6 @@
     },
     {
       "title": "Marktwerte Polen: Regula an Spitze – Deziel Jr. unter größten Gewinnern",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayer Leverkusen: Medina bereut Pokal-Ausraster – Wird Sperre reduziert?",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern: Ribéry-Transfer wäre fast gescheitert – „Dann ist Hoeneß explodiert“",
-      "source": "transfermarkt",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Forsberg verlängert bei Red Bull New York: „Ein wichtiger Spieler für diesen Verein“",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Marktwerte Brasilien: Größtes Minus für Ex-Barça-Profi Vitor Roque",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "VfB Stuttgart verlängert Vertrag mit Zukunftshoffnung Yanik Spalt",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Bayern-Boss Dreesen reagiert auf Prag-Klatsche: „Die Antwort ist nicht Winter-Transfers“",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "BVB verpasst K.o.-Runde der Youth League – FC Bayern & VfB Stuttgart weiter",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "An diesen neuen Strohhalm klammern sich die Schalker im Jahresendspurt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\"",
-      "source": "kicker",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Aus der Hessenliga in die Bundesliga: Jetzt ruhen die Hoffnungen auf \"Türsteher\" Maluze",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Capaldo: Nothelfer statt Luxus",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Neuer Trainer, neue Hoffnung: Die Dreierkette könnte Querfelds Rettungsanker sein",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Gladbachs Machino: Letzte Chance vor dem Schichtwechsel?",
-      "source": "kicker",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Medina: Entschuldigung bei Fans und Team, aber nicht bei Gruda",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Geduldsprobe und Gelassenheit: So läuft das Stage-Comeback",
-      "source": "kicker",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Omari-Ausfall trifft den HSV hart",
-      "source": "kicker",
-      "sentiment": -0.43
-    },
-    {
-      "title": "Nach dem Debakel gegen Slavia: Verspielt Bayern nun auch die Playoffs?",
-      "source": "kicker",
-      "sentiment": -0.8
-    },
-    {
-      "title": "Nur noch zwei vor Grifo: Die 10 meistausgewechselten Spieler der BL-Geschichte",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Top 8 für Bayern in weiter Ferne: Simuliere hier den Rest der CL-Ligaphase",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Die legendärsten neun Minuten der Bundesliga-Geschichte",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kimmich: \"Nicht der Moment, sich selbst anzulügen\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kompany: \"Wir haben etwas zu lösen, sonst passiert das nicht\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Eintracht Frankfurt: BVB-Preis für Ebnoutalib um 10 Millionen gestiegen",
       "source": "transfermarkt",
       "sentiment": 0
     }
