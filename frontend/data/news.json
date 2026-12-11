@@ -1,153 +1,153 @@
 {
   "news": [
     {
-      "title": "Marktwerte Bundesliga: Olise schreibt Geschichte – BVB auf Level von 2021",
+      "title": "Wirtz und Farke von Premier League ausgezeichnet - Spieler und Trainer des Monats",
+      "source": "transfermarkt",
+      "sentiment": 0.7
+    },
+    {
+      "title": "Werder Bremen bis Jahresende ohne Deman – Njinmah gegen Leverkusen wieder eine Option",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "RB Leipzig: Marktwert von Antonio Nusa klettert auf 70 Millionen",
+      "title": "Bayer Leverkusen: Marktwert-Gewinner Maza wertvollster Algerier der Historie",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "BVB: Sonderlob für Mane und „Notlösung“ Riedl – Auch Kobel fällt aus",
+      "title": "Eintracht Frankfurt: Hellmann spricht über Ebnoutalib-Gerüchte – Mahnung an Berater",
       "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Werder Bremen strebt Leihe von Quetant an: „Reicht noch nicht“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern: DFB-Sportgericht weist Einspruch von Joshua Kimmich zurück",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "FC Bayern: Olise knackt als 5. Spieler Marktwert-Schallmauer",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "U17-WM-Finale steht: Spanien siegt im Elfmeterschießen, Italien deklassiert Frankreich",
-      "source": "transfermarkt",
-      "sentiment": 0.55
-    },
-    {
-      "title": "DFB und Regionalligen einigen sich auf Kompassmodell – Abstimmung am 18. Dezember",
-      "source": "transfermarkt",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Scholze tippt 13. Bundesliga-Spieltag: Schalke als einziger im Tabellenkeller mit Punkt",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Hoffenheims Asllani schießt Anderlecht ab – Freiburg dreht Partie gegen Panathinaikos",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Blessin-Appell an Schiedsrichter: \"Es geht mir nur um die Fairness\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Künftig auch auf großer Bühne: Exner und Schwermer stehen auf der FIFA-Liste",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hütters Rückkehr nach Gladbach und der letzte Blick zurück: \"Ich würde es anders lösen\"",
-      "source": "kicker",
-      "sentiment": -0.07
-    },
-    {
-      "title": "Wie der BVB die Infektionswelle stoppen will - und wo die Grenzen liegen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hütter überrascht: \"Die Statistik kannte ich nicht\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayern winkt Vereinsrekord: Die längsten Serien ohne Auswärtsniederlage",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Baum erinnert an Alcacer-Tor: \"Gedacht das Stadion bricht zusammen\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "DFB weist Bayerns Einspruch gegen Kimmichs Sperre ab",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Posch in der Achterbahn: Vom Anker zum Wackelkandidaten und zurück",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "\"Nicht zu große Töne spucken\": BVB auf dem Weg zur Herbstmeisterschaft",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Kovac: \"Die Jungs betreiben Raubbau an ihrem Körper\"",
-      "source": "kicker",
-      "sentiment": 0.57
-    },
-    {
-      "title": "\"Ein Generalversagen\": Matthäus zählt Bayern an",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Kobel fehlt dem BVB bis Jahresende",
-      "source": "kicker",
       "sentiment": -0.3
     },
     {
-      "title": "Heimstärke als Vorbild: Fühlt sich Elversberg bald auch in der Fremde heimisch?",
+      "title": "TSV Havelse kämpft um Spielbetrieb in 3. Liga – Das ist das Problem",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Marktwerte Saudi-Arabien: Coman nur noch 4 Millionen vor Ronaldo – Félix zurück in Top-5",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Joaquín Papa übernimmt Traineramt bei Flamengo - Barroca als Technische Direktor",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Weltmeister Lloris beendet Karriere nach drei Jahren MLS – Meiste Spiele für Tottenham",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Magdeburg verpasst Sieg gegen Nürnberg – Lautern kommt kurz vor Schluss zurück",
+      "source": "transfermarkt",
+      "sentiment": 0.03
+    },
+    {
+      "title": "Schalke schießt den HSV ab – Karaman leitet S04-Sieg in Hamburg ein",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Schon zur Pause auf Kurs: Schalke feiert in Hamburg den zweiten Saisonsieg",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Arthur, das Bayer-Vorspielen - und die Werder-Zukunft?",
+      "source": "kicker",
+      "sentiment": 0.15
+    },
+    {
+      "title": "Zehn Punkte verschenkt: Gladbachs katastrophale Schlussphasen-Bilanz",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Aus der eigenen Hälfte: Bremens magische Nummer 10",
+      "title": "Undav antwortet spöttisch auf Matthäus-Kritik: \"Endlich weiß ich, woran es liegt\"",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Bayerns nächstes Fragezeichen: Fehlt Olise bei der Wiedergutmachung?",
+      "source": "kicker",
+      "sentiment": -0.17
+    },
+    {
+      "title": "Kabinen-Drama und Kapitäns-Frage bei Undav: Die Gründe für die VfB-Krise",
+      "source": "kicker",
+      "sentiment": -0.45
+    },
+    {
+      "title": "Demichelis will El Mala mit einem Startelf-Debütanten stoppen",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Nach dem Curda-Schock: Reagieren ist möglich - auch kompensieren?",
+      "title": "Werder vor dem Jahresausklang: \"Wir schwimmen zwischen den Welten\"",
       "source": "kicker",
-      "sentiment": -0.35
+      "sentiment": 0
     },
     {
-      "title": "Vorwürfe und ein juristisch kniffliger Teil-Rücktritt: Neue Unruhe in Gladbach",
+      "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Matthäus mit harter Kritik am VfB und Undav",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
+      "source": "kicker",
+      "sentiment": -0.2
+    },
+    {
+      "title": "Nächster Ausfall in der VfB-Abwehr: Für Hendriks ist das Jahr gelaufen",
       "source": "kicker",
       "sentiment": -0.5
     },
     {
-      "title": "Fünfter Trainerwechsel 2026: Genclerbirligi trennt sich von Storck",
-      "source": "transfermarkt",
+      "title": "Matthäus leidet mit Gladbach: \"Will gar nicht an einen Abstieg denken\"",
+      "source": "kicker",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Quansah spielt sich in den Fokus von Top-Klubs - Lewandowski-Gerüchte haltlos",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
+      "source": "kicker",
+      "sentiment": -0.05
+    },
+    {
+      "title": "\"Wir waren in der Falle\": Hellmann zum Eintracht-Jahr 2026",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Das Bundesliga-Quiz zum 13. Spieltag",
+      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Eriksen verkündet Karriereende – Däne war im Juni erneut auf dem Platz kollabiert",
-      "source": "transfermarkt",
-      "sentiment": 0
+      "title": "Kramaric auf der Pirsch: Wer am häufigsten gegen Bayern in der Bundesliga traf",
+      "source": "kicker",
+      "sentiment": -0.3
     },
     {
-      "title": "Marktwerte Polen: Regula an Spitze – Deziel Jr. unter größten Gewinnern",
-      "source": "transfermarkt",
+      "title": "Wer überträgt HSV gegen FC Schalke 04 heute live im Free-TV und Stream?",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Fairplay-Award statt Elfmeter: Die Bundesliga vor dem VAR",
+      "source": "kicker",
       "sentiment": 0
     }
   ]
