@@ -1,154 +1,154 @@
 {
   "news": [
     {
-      "title": "Como-Präsident bestätigt: So teuer ist Nico Paz für Real Madrid",
+      "title": "FC Barcelona deklassiert Aufsteiger Málaga – Flick-Lob für Adeyemi",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Pochettino-Nachfolge: Richards möchte Trainer aus den USA – Chance für Cherundolo?",
+      "title": "Inter Mailand bestraft DFB-Spieler Yann Bisseck nach Autounfall",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "FC Augsburg: Alaba gratuliert Gregoritsch zu Bundesliga-Rekord",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Wolfsburg verlängert erneut mit Pervan – Könnte Reitmaier als ältesten VfL-Spieler ablösen",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Lupenreiner Hattrick: Harres zerlegt Hannover – Hertha patzt erneut, KSC-Krise verschärft sich",
-      "source": "transfermarkt",
-      "sentiment": 0.17
-    },
-    {
-      "title": "Salihamidzic: „Sehr gute Transferperiode 2022“ – FC Bayern holte Mané & Co.",
-      "source": "transfermarkt",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Bericht über Verkehrsunfall: Inter streicht Bisseck aus dem Kader für das Spiel gegen Turin",
+      "title": "Borussia Mönchengladbach: Das sagt Hoffnungsträger Wael Mohya zur Zukunft",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "PSV erhöht Angebot für Neapels De Bruyne – Würde unter teuerste Ü35-Profis springen",
+      "title": "2. Liga: VfL Wolfsburg und VfL Bochum rücken vor – St. Pauli holt Punkt",
       "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Bundesliga: BVB festigt Tabellenführung, Köln schlägt RB, Stuttgart beendet Krise",
-      "source": "transfermarkt",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Uhlig wird bei Austria Wien zur Dauerlösung: „Ausgeprägtes Fußballverständnis“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Gladbach verpasst gegen Frankfurt Sprung auf Platz 17 – Erneut später Gegentreffer",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Hoeneß verzichtet auf Undav: \"Es ging darum, die bestmögliche Mannschaft auf den Platz zu bringen\"",
-      "source": "kicker",
-      "sentiment": 0.7
-    },
-    {
-      "title": "Dortmunds 3:0 ist für Baum regelwidrig: \"Nmecha schubst Fellhauer weg\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Hoeneß hat die Zeichen der Zeit erkannt\": Stuttgart mit neuem Mut",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Zieler: \"Hat gezeigt, dass noch ein bisschen was in mir steckt\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Das Prinzip Ketchup-Flasche: Dortmunds neue \"starke Waffe\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schlotterbeck: Dortmund noch nicht der Primus, aber \"unser Kader wird noch besser\"",
-      "source": "kicker",
-      "sentiment": 0.05
-    },
-    {
-      "title": "Kovac über die vier Standard-Tore: \"Es ist nicht zu erklären\"",
-      "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Bayern wohl ohne Olise: \"Michael hat mit vielen, vielen Schmerzen gespielt\"",
-      "source": "kicker",
-      "sentiment": 0.4
+      "title": "Sieg im Rom-Derby: Lazios historischer Lauf hält an – Gattuso winkt Startrekord",
+      "source": "transfermarkt",
+      "sentiment": 0.5
     },
     {
-      "title": "Urbig fehlt Bayern auch gegen Hoffenheim",
+      "title": "Matanovic beschert SC Freiburg Champions-League-Platz zu Weihnachten",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "DFB-Pokal: VfB Stuttgart & RB Leipzig zu Zweitligisten – FC Bayern auswärts",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Eintracht Braunschweig: Sportboss Benjamin Kessel tritt zurück",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "FC Bayern verliert auch bei TSG Hoffenheim deutlich – „Nicht gut genug“",
+      "source": "transfermarkt",
+      "sentiment": -0.45
+    },
+    {
+      "title": "LIVE! Leverkusens Konter sitzt - Füllkrug lässt Bayer kurz zittern",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Krise setzt sich fort: Bayern verliert auch in Hoffenheim",
+      "source": "kicker",
+      "sentiment": -0.27
+    },
+    {
+      "title": "So kriegt Schalke zum Jahresende doch noch die Kurve",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Fortschritt trifft Schwachstellen: Die Eintracht bleibt auf Kurs",
       "source": "kicker",
       "sentiment": 0.1
     },
     {
-      "title": "299 Bundesliga-Spiele: Gregoritsch überholt Alaba und ist Rekord-Österreicher",
+      "title": "BVB trauert um Theodor Redder",
       "source": "kicker",
-      "sentiment": 0
+      "sentiment": 0.57
     },
     {
-      "title": "Katic, Karaman und Co. liefern: Wie Muslics Paderborn-Ansage in Hamburg fruchtete",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Nutzt Hoffenheim gegen Bayern die Gunst der Stunde?",
-      "source": "kicker",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Kompanys Anekdote zum Verletzungspech: \"Seit Luca Toni nicht mehr gesehen\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Vinnie, was für einen Fehler hast du damals gemacht?\"",
-      "source": "kicker",
-      "sentiment": -0.8
-    },
-    {
-      "title": "\"Offensive verliert wieder einen Anker\": Kompany-Puzzle gegen Hoffenheim",
+      "title": "Bobic geht Undav an: \"Ich war erschrocken - er hat ein paar Kilo zu viel\"",
       "source": "kicker",
       "sentiment": -0.4
     },
     {
-      "title": "\"Kein Guru geworden\": Kompany erklärt mit Blumen-Metapher die Bayern-Krise",
+      "title": "Der Jüngste geht voran: Mohya beeindruckt auch die Mitspieler",
       "source": "kicker",
-      "sentiment": -0.7
+      "sentiment": -0.65
     },
     {
-      "title": "Arangos Traumtor: Ein junger Trapp kann nur staunen",
+      "title": "Meiste Gegentore gegen einen Klub: Bleibt Baumann Bayerns Lieblingskeeper?",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Polzin unzufrieden mit Intensität: \"Dann musst du das besser ausspielen\"",
+      "title": "Baum: \"Die erste Hälfte war aus meiner Sicht ein 0:0-Spiel\"",
       "source": "kicker",
-      "sentiment": -0.5
+      "sentiment": -0.4
     },
     {
-      "title": "Muslic erleichtert: \"So ein Spiel haben uns heute wenige zugetraut\"",
+      "title": "Baumann treibt Neuer vor sich her",
+      "source": "kicker",
+      "sentiment": -0.35
+    },
+    {
+      "title": "Ist Schalke schon ein Endspiel für Gladbach, Herr Blessin?",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Wer überträgt TSG Hoffenheim gegen Bayern München heute live im TV und Stream?",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Hütter schwärmt von Gegner Mohya: \"Große Zukunft vor sich\"",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "\"Gegen uns bringt jeder seine schlechteste Leistung\": Elversbergs Wagner scherzt",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Nicht nur eine Frage des Tempos: Dortmund sucht die offensive Durchschlagskraft",
+      "title": "Blessin lobt Frankfurts Sechser: \"Das sind Raubtiere, oder?\"",
       "source": "kicker",
       "sentiment": 0
+    },
+    {
+      "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Angeführt von Mohya: \"Ein Auftritt, der Hoffnung machen darf \"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Demichelis angefressen: \"Lassen den Gegner zu einfach Tore schießen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Matthäus: \"Der BVB darf das Wort 'Meisterschaft' in den Mund nehmen\"",
+      "source": "kicker",
+      "sentiment": 0.6
     }
   ]
 }
