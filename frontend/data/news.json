@@ -1,154 +1,154 @@
 {
   "news": [
     {
-      "title": "FC Barcelona deklassiert Aufsteiger Málaga – Flick-Lob für Adeyemi",
+      "title": "Nach Spieltag 13: FC Bayern so schlecht wie zuletzt unter Kovac und Flick",
       "source": "transfermarkt",
-      "sentiment": 0
+      "sentiment": 0.6
     },
     {
-      "title": "Inter Mailand bestraft DFB-Spieler Yann Bisseck nach Autounfall",
+      "title": "Ex-Marokko-Coach Regragui übernimmt bei Stade Rennes",
       "source": "transfermarkt",
-      "sentiment": 0.3
+      "sentiment": -0.9
     },
     {
-      "title": "FC Augsburg: Alaba gratuliert Gregoritsch zu Bundesliga-Rekord",
+      "title": "Ex-HSV-Stürmer Paolo Guerrero gewinnt erstmals peruanische Meisterschaft",
       "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Borussia Mönchengladbach: Das sagt Hoffnungsträger Wael Mohya zur Zukunft",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "2. Liga: VfL Wolfsburg und VfL Bochum rücken vor – St. Pauli holt Punkt",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Sieg im Rom-Derby: Lazios historischer Lauf hält an – Gattuso winkt Startrekord",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Matanovic beschert SC Freiburg Champions-League-Platz zu Weihnachten",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "DFB-Pokal: VfB Stuttgart & RB Leipzig zu Zweitligisten – FC Bayern auswärts",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Eintracht Braunschweig: Sportboss Benjamin Kessel tritt zurück",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "FC Bayern verliert auch bei TSG Hoffenheim deutlich – „Nicht gut genug“",
-      "source": "transfermarkt",
-      "sentiment": -0.45
-    },
-    {
-      "title": "LIVE! Leverkusens Konter sitzt - Füllkrug lässt Bayer kurz zittern",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Krise setzt sich fort: Bayern verliert auch in Hoffenheim",
-      "source": "kicker",
-      "sentiment": -0.27
-    },
-    {
-      "title": "So kriegt Schalke zum Jahresende doch noch die Kurve",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Fortschritt trifft Schwachstellen: Die Eintracht bleibt auf Kurs",
-      "source": "kicker",
-      "sentiment": 0.1
-    },
-    {
-      "title": "BVB trauert um Theodor Redder",
-      "source": "kicker",
       "sentiment": 0.57
     },
     {
-      "title": "Bobic geht Undav an: \"Ich war erschrocken - er hat ein paar Kilo zu viel\"",
-      "source": "kicker",
-      "sentiment": -0.4
+      "title": "Marktwerte Portugal: Prestianni nun wertvollster Profi – Minus für Ex-Schalker Zalazar",
+      "source": "transfermarkt",
+      "sentiment": 0
     },
     {
-      "title": "Der Jüngste geht voran: Mohya beeindruckt auch die Mitspieler",
-      "source": "kicker",
-      "sentiment": -0.65
+      "title": "Bayer Leverkusen: DFB setzt Teile von Medina-Sperre zur Bewährung aus",
+      "source": "transfermarkt",
+      "sentiment": 0
     },
     {
-      "title": "Meiste Gegentore gegen einen Klub: Bleibt Baumann Bayerns Lieblingskeeper?",
+      "title": "Marktwerte Argentinien: Top-Talent Aranda löst Almada an Spitze ab",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Turbulenzen in Italien: Galliani neuer Verbandspräsident – Mancini bleibt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Basel in der Krise – Trainer Jokanovic schon wieder vor Aus",
+      "source": "transfermarkt",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Ex-Schalke-Profi Timo Baumgartl verlängert bei MLS-Klub St. Louis CITY",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Italien-Europameister Francesco Acerbi beendet Karriere",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Union sucht den Heldt-Nachfolger: Kehrt Kessel zurück?",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Zwei Problem-Positionen zum Nachbessern: Die Wende unter Thorup bleibt aus",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Baum: \"Die erste Hälfte war aus meiner Sicht ein 0:0-Spiel\"",
+      "title": "Wird der FC Bayern noch Meister?",
       "source": "kicker",
-      "sentiment": -0.4
+      "sentiment": 0.55
     },
     {
-      "title": "Baumann treibt Neuer vor sich her",
-      "source": "kicker",
-      "sentiment": -0.35
-    },
-    {
-      "title": "Ist Schalke schon ein Endspiel für Gladbach, Herr Blessin?",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Wer überträgt TSG Hoffenheim gegen Bayern München heute live im TV und Stream?",
+      "title": "Finales Urteil: DFB reduziert Medinas Sperre",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
+      "title": "Beraterwechsel als Zeichen: Köln geht im Januar auf Stürmersuche",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Hütter schwärmt von Gegner Mohya: \"Große Zukunft vor sich\"",
+      "title": "Ausfall in München: Regeer erleidet Gehirnerschütterung",
       "source": "kicker",
-      "sentiment": 0.4
+      "sentiment": -0.5
     },
     {
-      "title": "\"Gegen uns bringt jeder seine schlechteste Leistung\": Elversbergs Wagner scherzt",
+      "title": "\"Wir müssen aufhören, darüber zu reden, dass irgendwer fehlt\"",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Gladbach und die verspielten Punkte: \"Das ist definitiv in den Köpfen\"",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Blessin lobt Frankfurts Sechser: \"Das sind Raubtiere, oder?\"",
+      "title": "Tabellenrechner: Wer wird Herbstmeister in der Bundesliga?",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Ilzer froh: \"Haben Wege gefunden, das Bayern-Spiel zu stressen\"",
+      "source": "kicker",
+      "sentiment": 0.65
+    },
+    {
+      "title": "Stuttgarts 14, die die Bremer auf die Palme brachte",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
+      "title": "Ein Schalker, drei Kölner und Matanovic: Die kicker-Elf des 13. Spieltags",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Wenn Füllkrug nicht trifft, dann verliert Werder Bremen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Du hast keine Ausreden\": Kompany vor wichtigen Aufgaben",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Matanovic kaum zu halten: \"Früher oder später kommt der Zeitpunkt\"",
+      "source": "kicker",
+      "sentiment": 0.55
+    },
+    {
+      "title": "Kompany: \"Wer steht auf, wer hat Bock auf diesen Streit?\"",
       "source": "kicker",
       "sentiment": -0.7
     },
     {
-      "title": "Angeführt von Mohya: \"Ein Auftritt, der Hoffnung machen darf \"",
+      "title": "\"Wieso nicht?\" Maza spricht offen über das Titelrennen",
       "source": "kicker",
-      "sentiment": 0
+      "sentiment": 0.57
     },
     {
-      "title": "Demichelis angefressen: \"Lassen den Gegner zu einfach Tore schießen\"",
+      "title": "Schweiger Zagadou macht von sich reden: \"Das ist die Geschichte des Spiels\"",
       "source": "kicker",
-      "sentiment": 0
+      "sentiment": 0.35
     },
     {
-      "title": "Matthäus: \"Der BVB darf das Wort 'Meisterschaft' in den Mund nehmen\"",
+      "title": "\"Wie bei den drei Musketieren\": Eberl nimmt die Mannschaft in Schutz",
       "source": "kicker",
-      "sentiment": 0.6
+      "sentiment": 0
     }
   ]
 }
