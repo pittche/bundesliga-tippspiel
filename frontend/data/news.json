@@ -1,6 +1,111 @@
 {
   "news": [
     {
+      "title": "Edwin Quintero: Jahrhunderttalent dem Zwillingsbruder voraus zu Arsenal",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Ben Seghir soll Bayer Leverkusen verlassen – Rückkehr in Ligue 1?",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Marktwerte Österreich: Mazurek neue Ligaspitze – Supertalent Weinhandl wieder mit Plus",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Arsenal verlängert vorzeitig mit Jurriën Timber",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Paris Brunner verlängert bei AS Monaco – BVB behält Matching Right",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "FC Bayern: Umdenken bei Wintertransfers? Lennart Karl für Marktwert zu haben",
+      "source": "transfermarkt",
+      "sentiment": 0.03
+    },
+    {
+      "title": "Marktwerte 2. Bundesliga: Hertha BSC im Hoch – Wolfsburg größter Verlierer",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Schiedsrichter-Auswertung: Werder Bremen doppelt benachteiligt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Argentinien, Paraguay und Uruguay erhalten Ticket für WM 2030",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "FC Augsburg: Bundesliga-Rekordspieler Gouweleeuw beendet Karriere",
+      "source": "transfermarkt",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Gouweleeuw mit emotionalen Worten: \"Kreis schließt sich für mich\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Polzins nächster Umbau ist gewollt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Nur 146 Einsatzminuten für Trimmel: \"Für mich ist das die schwierigste Saison bei Union\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Abschied am Samstag: Gouweleeuw beendet Karriere schon im Winter",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "An alter Wirkungsstätte: Götzes Wichtigkeit mit Wort und Tat",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Quarterback Veerman und der Vorteil der kurzen Pässe",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wehrle zu Spielerverkäufen: \"Das ist schlichtweg falsch\"",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Mittelstädt über Undav: \"Jeder Einzelne steht hinter ihm\"",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
       "title": "Marktwerte Spanien: Weltrekord für Lamine Yamal – Barça nähert sich Real Madrid",
       "source": "transfermarkt",
       "sentiment": 0.3
@@ -44,111 +149,6 @@
       "title": "Messi sorgt für Novum: Zum dritten Mal in Folge MVP der MLS",
       "source": "transfermarkt",
       "sentiment": 0.6
-    },
-    {
-      "title": "1. FC Köln und Trainer Kwasniok einigen sich außergerichtlich",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
-      "source": "kicker",
-      "sentiment": -0.77
-    },
-    {
-      "title": "Experten-Interview: Wann wird Mission zum Problem?",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Bitte einen Hattrick gegen Gladbach\": Fans mit Wunsch an Sylla",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Auch im Winter gilt: Kein Augsburger ist unverkäuflich",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Dortmunds Meyer: 763 Tage weg und doch kein bisschen wacklig",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Bremens Bayern-Plan - und die \"Riesenchance\" für Wojcik",
-      "source": "kicker",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Bayerns Jahresabschluss gegen Werder live im Free-TV",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Sané vor dem vorzeitigen Aus bei Galatasaray? - Acerbi beendet Karriere",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Die 15 steht in der Luft, der BVB mit der Schale da",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Nach Spieltag 13: FC Bayern so schlecht wie zuletzt unter Kovac und Flick",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Ex-Marokko-Coach Regragui übernimmt bei Stade Rennes",
-      "source": "transfermarkt",
-      "sentiment": -0.9
-    },
-    {
-      "title": "Ex-HSV-Stürmer Paolo Guerrero gewinnt erstmals peruanische Meisterschaft",
-      "source": "transfermarkt",
-      "sentiment": 0.57
-    },
-    {
-      "title": "Marktwerte Portugal: Prestianni nun wertvollster Profi – Minus für Ex-Schalker Zalazar",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayer Leverkusen: DFB setzt Teile von Medina-Sperre zur Bewährung aus",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Marktwerte Argentinien: Top-Talent Aranda löst Almada an Spitze ab",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Turbulenzen in Italien: Galliani neuer Verbandspräsident – Mancini bleibt",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Basel in der Krise – Trainer Jokanovic schon wieder vor Aus",
-      "source": "transfermarkt",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Ex-Schalke-Profi Timo Baumgartl verlängert bei MLS-Klub St. Louis CITY",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Italien-Europameister Francesco Acerbi beendet Karriere",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
-      "source": "kicker",
-      "sentiment": -0.3
     }
   ]
 }
