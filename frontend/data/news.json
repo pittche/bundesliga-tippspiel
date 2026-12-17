@@ -1,6 +1,111 @@
 {
   "news": [
     {
+      "title": "Newcastle plant „neues Weltklasse-Stadion“ - St. James' Park muss weichen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Agu-Deal bei Werder Bremen auf Eis gelegt – Fritz bekräftigt Quetant-Plan",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Real Madrid: Mourinho kontert Endrick-Berater – Diskussion über Transfer",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Pandev wird Trainer von Nordmazedonien – Reform in der heimischen Liga",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Hannover 96: Marcel Hartel über Wagner, Stürmersuche und seine Zukunft",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Laciné Megnan: Entscheidung gegen PSG – Nächster Frankreich-Superstar?",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern: Lewandowski bietet Hilfe an - Spielpause bei Chicago Fire",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Ex-KSC-Trainer Christian Eichner Favorit beim SK Sturm Graz",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Union Berlins Trimmel hat noch Lust: Kein Abschied oder Karriereende",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Jorginho nach Dopingvergehen lange gesperrt – Verpasst mindestens 23 Spiele",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Neue Chance für Lynen: Werders Personal-Puzzle für den \"Zahnarzt-Besuch\" in München",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Neue Bayern-Sorgen vor Bremen: \"Es gibt wieder ein paar Fragezeichen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Wird so viel spekuliert\": Freund reagiert auf Lewandowski-Interview",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Dante: Upamecano ist der beste Innenverteidiger der Welt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Dantes lustige Anekdote zu Heynckes: \"Dante hombre!\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Dante über \"Vorbild\" Kompany: \"Er ist krass\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
+      "source": "kicker",
+      "sentiment": -0.2
+    },
+    {
+      "title": "17 Gelbe Karten zum unrühmlichen Bundesliga-Rekord",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Lewandowskis Gedanken zur Bayern-Rückkehr: \"Ich würde gerne helfen\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
       "title": "Edwin Quintero: Jahrhunderttalent dem Zwillingsbruder voraus zu Arsenal",
       "source": "transfermarkt",
       "sentiment": 0
@@ -42,111 +147,6 @@
     },
     {
       "title": "Argentinien, Paraguay und Uruguay erhalten Ticket für WM 2030",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "FC Augsburg: Bundesliga-Rekordspieler Gouweleeuw beendet Karriere",
-      "source": "transfermarkt",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Gouweleeuw mit emotionalen Worten: \"Kreis schließt sich für mich\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Polzins nächster Umbau ist gewollt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Nur 146 Einsatzminuten für Trimmel: \"Für mich ist das die schwierigste Saison bei Union\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Abschied am Samstag: Gouweleeuw beendet Karriere schon im Winter",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "An alter Wirkungsstätte: Götzes Wichtigkeit mit Wort und Tat",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Quarterback Veerman und der Vorteil der kurzen Pässe",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wehrle zu Spielerverkäufen: \"Das ist schlichtweg falsch\"",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Mittelstädt über Undav: \"Jeder Einzelne steht hinter ihm\"",
-      "source": "kicker",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Marktwerte Spanien: Weltrekord für Lamine Yamal – Barça nähert sich Real Madrid",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "VfB Stuttgart braucht Einnahmen: Sextett im Wert von 127 Millionen im Schaufenster",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Basel: Oliver Kreuzer wird Sportdirektor – Auch Valentin Stocker zurück",
-      "source": "transfermarkt",
-      "sentiment": -0.22
-    },
-    {
-      "title": "Lamine Yamal setzt neuen Meilenstein: Die Entwicklung der Rekordmarktwerte",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "DFB-Team: Oliver Baumann über WM-Enttäuschung und Herabsetzung",
-      "source": "transfermarkt",
-      "sentiment": 0.23
-    },
-    {
-      "title": "Bayer Leverkusen: Oermanns Transfer zum VfL Wolfsburg auf Zielgeraden",
-      "source": "transfermarkt",
-      "sentiment": 0.35
-    },
-    {
-      "title": "1. FC Nürnberg verliert Talent Heß - Berater kritisiert Ex-Sportchef",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "UEFA, Fifpro, Europas Ligen & Klubs einig: Wochenlange Pause für Profis",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Messi sorgt für Novum: Zum dritten Mal in Folge MVP der MLS",
       "source": "transfermarkt",
       "sentiment": 0.6
     }
