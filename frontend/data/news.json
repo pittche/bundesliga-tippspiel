@@ -1,154 +1,154 @@
 {
   "news": [
     {
-      "title": "Newcastle plant „neues Weltklasse-Stadion“ - St. James' Park muss weichen",
+      "title": "Ritter-Wechsel vom BVB zu Schalke konkreter – Noch keine Ablöse-Einigung",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Agu-Deal bei Werder Bremen auf Eis gelegt – Fritz bekräftigt Quetant-Plan",
+      "title": "Real Madrids Endrick: „Mourinho großartiger Trainer, aber ich will weg“",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Real Madrid: Mourinho kontert Endrick-Berater – Diskussion über Transfer",
+      "title": "Netflix sichert sich US-Rechte für WM 2030 und 2034",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "SC Freiburg zieht direkt ins Conference-League-Achtelfinale – Vier Gegner möglich",
       "source": "transfermarkt",
       "sentiment": 0.3
     },
     {
-      "title": "Pandev wird Trainer von Nordmazedonien – Reform in der heimischen Liga",
+      "title": "Olympique Marseille: Punktabzug trotz gelockerter Finanzauflagen",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Mukhammad Khakimov: Usbekistans nächster Export? Von Cannavaro lernen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Basel grätscht SK Sturm bei Eichner dazwischen – Abstiegskampf statt Europacup?",
+      "source": "transfermarkt",
+      "sentiment": -0.33
+    },
+    {
+      "title": "Tietz bald für Polen? Mainz-Stürmer träumt von DFB-Debüt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "BVB verlängert mit Waldemar Anton –  – Künftig unter Bestverdienern",
       "source": "transfermarkt",
       "sentiment": 0.4
     },
     {
-      "title": "Hannover 96: Marcel Hartel über Wagner, Stürmersuche und seine Zukunft",
+      "title": "Kompassmodell kommt: DFB beschließt Regionalliga-Reform",
       "source": "transfermarkt",
-      "sentiment": 0
+      "sentiment": -0.05
     },
     {
-      "title": "Laciné Megnan: Entscheidung gegen PSG – Nächster Frankreich-Superstar?",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern: Lewandowski bietet Hilfe an - Spielpause bei Chicago Fire",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Ex-KSC-Trainer Christian Eichner Favorit beim SK Sturm Graz",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Union Berlins Trimmel hat noch Lust: Kein Abschied oder Karriereende",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Jorginho nach Dopingvergehen lange gesperrt – Verpasst mindestens 23 Spiele",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Neue Chance für Lynen: Werders Personal-Puzzle für den \"Zahnarzt-Besuch\" in München",
+      "title": "Die Vertragslaufzeiten der BVB-Profis",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Neue Bayern-Sorgen vor Bremen: \"Es gibt wieder ein paar Fragezeichen\"",
+      "title": "Anton verlängert vorzeitig beim BVB: \"Absolute Säule\"",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Tah über Musiala: \"Wünsche mir, dass er die Hoffnung nicht verliert\"",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Schalke dreimal abends: Bundesliga setzt Spieltage 19 bis 22 an",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "\"Wird so viel spekuliert\": Freund reagiert auf Lewandowski-Interview",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
+      "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Dante: Upamecano ist der beste Innenverteidiger der Welt",
+      "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
+      "source": "kicker",
+      "sentiment": 0.23
+    },
+    {
+      "title": "Die Eskalation der bayerischen Nummer 18",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Dantes lustige Anekdote zu Heynckes: \"Dante hombre!\"",
+      "title": "Ein \"Flexgerät\" und \"keine Angst\": Gladbach schöpft Hoffnung vor Schalke",
       "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Dante über \"Vorbild\" Kompany: \"Er ist krass\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
-      "source": "kicker",
-      "sentiment": -0.2
-    },
-    {
-      "title": "17 Gelbe Karten zum unrühmlichen Bundesliga-Rekord",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Lewandowskis Gedanken zur Bayern-Rückkehr: \"Ich würde gerne helfen\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Edwin Quintero: Jahrhunderttalent dem Zwillingsbruder voraus zu Arsenal",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Ben Seghir soll Bayer Leverkusen verlassen – Rückkehr in Ligue 1?",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Marktwerte Österreich: Mazurek neue Ligaspitze – Supertalent Weinhandl wieder mit Plus",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Arsenal verlängert vorzeitig mit Jurriën Timber",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Paris Brunner verlängert bei AS Monaco – BVB behält Matching Right",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "FC Bayern: Umdenken bei Wintertransfers? Lennart Karl für Marktwert zu haben",
-      "source": "transfermarkt",
       "sentiment": 0.03
     },
     {
-      "title": "Marktwerte 2. Bundesliga: Hertha BSC im Hoch – Wolfsburg größter Verlierer",
-      "source": "transfermarkt",
-      "sentiment": 0.4
+      "title": "OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
+      "source": "kicker",
+      "sentiment": -0.7
     },
     {
-      "title": "Schiedsrichter-Auswertung: Werder Bremen doppelt benachteiligt",
-      "source": "transfermarkt",
+      "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
+      "source": "kicker",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Hütter warnt: \"Wenn es um die Statistik geht, müsste man gar nicht anreisen\"",
+      "source": "kicker",
+      "sentiment": -0.65
+    },
+    {
+      "title": "Mäzen Hopp gibt seine Anteile an der TSG Hoffenheim zurück",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Wagner: \"Für mich hat sich das Jahr etwas wilder angefühlt\"",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
+      "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Argentinien, Paraguay und Uruguay erhalten Ticket für WM 2030",
-      "source": "transfermarkt",
-      "sentiment": 0.6
+      "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilität",
+      "source": "kicker",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Kompany: \"Es geht nicht um Änderungen\"",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "\"Wir werden besser\": Elversbergs Entwicklung ist noch lange nicht abgeschlossen",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Das Bundesliga-Quiz zum 14. Spieltag",
+      "source": "kicker",
+      "sentiment": 0
     }
   ]
 }
