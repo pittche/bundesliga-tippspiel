@@ -1,72 +1,97 @@
 {
   "news": [
     {
-      "title": "Ritter-Wechsel vom BVB zu Schalke konkreter – Noch keine Ablöse-Einigung",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Real Madrids Endrick: „Mourinho großartiger Trainer, aber ich will weg“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Netflix sichert sich US-Rechte für WM 2030 und 2034",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "SC Freiburg zieht direkt ins Conference-League-Achtelfinale – Vier Gegner möglich",
+      "title": "BVB: Anton-Verlängerung „starkes Zeichen“ –  Ricken über Wintertransfers",
       "source": "transfermarkt",
       "sentiment": 0.3
     },
     {
-      "title": "Olympique Marseille: Punktabzug trotz gelockerter Finanzauflagen",
+      "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
       "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern schlägt Werder – Upamecano zieht mit Kane in Torjägerliste gleich",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Müller und Vancouver gewinnen erstmals MLS-Titel",
+      "source": "transfermarkt",
+      "sentiment": 0.32
+    },
+    {
+      "title": "FC Bayern: Emotionales Jahresfazit von Trainer Vincent Kompany",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Alaettin Ekici: Mit dem Bruder und für die Familie zu Fenerbahce",
+      "source": "transfermarkt",
+      "sentiment": -0.1
+    },
+    {
+      "title": "HSV verlängert mit Sportdirektor Costa",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Energie Cottbus: Topscorer Cigerci vor dem Aus – Erklärung von Wollitz",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Klinsmann über Bayern-Krise, Zirkzee, BVB und deutsche Stürmer",
+      "source": "transfermarkt",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Thioune übers Träumen: \"Waren mit einem Bein in der zweiten Liga\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Die Liebe zum Spiel vereint: Da Costa setzt sich zum enttäuschten Hector",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Vorzeitige Bescherung: HSV verlängert mit Costa",
+      "source": "kicker",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Luxus und Problem: Gladbachs neue Kaderbreite",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Rekorde, Rekorde: Ein 19. Sieg für die Ewigkeit",
+      "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Mukhammad Khakimov: Usbekistans nächster Export? Von Cannavaro lernen",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Basel grätscht SK Sturm bei Eichner dazwischen – Abstiegskampf statt Europacup?",
-      "source": "transfermarkt",
-      "sentiment": -0.33
-    },
-    {
-      "title": "Tietz bald für Polen? Mainz-Stürmer träumt von DFB-Debüt",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "BVB verlängert mit Waldemar Anton –  – Künftig unter Bestverdienern",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Kompassmodell kommt: DFB beschließt Regionalliga-Reform",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Die Vertragslaufzeiten der BVB-Profis",
+      "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Anton verlängert vorzeitig beim BVB: \"Absolute Säule\"",
+      "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem träumen",
       "source": "kicker",
-      "sentiment": 0.4
+      "sentiment": 0
     },
     {
-      "title": "Tah über Musiala: \"Wünsche mir, dass er die Hoffnung nicht verliert\"",
+      "title": "Kompany erzählt von Krankenhaus: \"Am ersten Tag standen 30 Leute da\"",
       "source": "kicker",
-      "sentiment": -0.4
+      "sentiment": 0.53
     },
     {
-      "title": "Schalke dreimal abends: Bundesliga setzt Spieltage 19 bis 22 an",
+      "title": "\"Dann nehme ich es als Ostergeschenk\": Werder arbeitet am Füllkrug-Verbleib",
       "source": "kicker",
       "sentiment": 0
     },
@@ -76,79 +101,54 @@
       "sentiment": 0.5
     },
     {
-      "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
-      "source": "kicker",
-      "sentiment": 0.23
-    },
-    {
-      "title": "Die Eskalation der bayerischen Nummer 18",
+      "title": "Kein Foul? Über diese Szene stritten Bayer- und SGE-Fans",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Ein \"Flexgerät\" und \"keine Angst\": Gladbach schöpft Hoffnung vor Schalke",
+      "title": "Nach erstmaligem Einsatz als Sechser: Brown spricht über seine Allrounder-Rolle",
       "source": "kicker",
-      "sentiment": 0.03
+      "sentiment": 0.5
     },
     {
-      "title": "OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
-      "source": "kicker",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Hütter warnt: \"Wenn es um die Statistik geht, müsste man gar nicht anreisen\"",
-      "source": "kicker",
-      "sentiment": -0.65
-    },
-    {
-      "title": "Mäzen Hopp gibt seine Anteile an der TSG Hoffenheim zurück",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Wagner: \"Für mich hat sich das Jahr etwas wilder angefühlt\"",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
+      "title": "Gnabry, Davies und Co.: Was die Rückkehrer den Bayern bringen",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
+      "title": "Fan-Protest in München: \"Übernehmt Verantwortung\"",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilität",
+      "title": "Hopps Rückzug kam auch für die TSG-Bosse \"überraschend\"",
       "source": "kicker",
-      "sentiment": 0.1
+      "sentiment": 0
     },
     {
-      "title": "Kompany: \"Es geht nicht um Änderungen\"",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "\"Wir werden besser\": Elversbergs Entwicklung ist noch lange nicht abgeschlossen",
+      "title": "Blessins Devise gegen Schalke: \"Kühler Kopf und heißes Herz\"",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Das Bundesliga-Quiz zum 14. Spieltag",
+      "title": "Hoeneß über Undav-Diskussion: \"Das Ding muss jetzt ruhen\"",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
+      "source": "kicker",
+      "sentiment": -0.13
+    },
+    {
+      "title": "Muslic sorgt gegen Gladbach für Schalker Premiere",
       "source": "kicker",
       "sentiment": 0
+    },
+    {
+      "title": "Fischer über Amiris Kritik: \"Er hat den Nagel auf den Kopf getroffen\"",
+      "source": "kicker",
+      "sentiment": 0.05
     }
   ]
 }
