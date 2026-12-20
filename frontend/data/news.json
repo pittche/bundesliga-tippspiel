@@ -1,154 +1,154 @@
 {
   "news": [
     {
-      "title": "BVB: Anton-Verlängerung „starkes Zeichen“ –  Ricken über Wintertransfers",
+      "title": "RB Leipzig: Mintzlaff schließt Trainerwechsel aus",
       "source": "transfermarkt",
-      "sentiment": 0.3
+      "sentiment": -0.15
     },
     {
-      "title": "Man United: Verhandlung mit Real Madrid über höhere Ablöse für JJ Gabriel",
+      "title": "Eintracht Frankfurt hadert mit Elfmeter-Szene gegen Leverkusen",
       "source": "transfermarkt",
-      "sentiment": 0
+      "sentiment": 0.5
     },
     {
-      "title": "Nürnberg erneut sieglos: Kyereh-Ersatz Opitz glänzt bei Osnabrück",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern schlägt Werder – Upamecano zieht mit Kane in Torjägerliste gleich",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Müller und Vancouver gewinnen erstmals MLS-Titel",
-      "source": "transfermarkt",
-      "sentiment": 0.32
-    },
-    {
-      "title": "FC Bayern: Emotionales Jahresfazit von Trainer Vincent Kompany",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Alaettin Ekici: Mit dem Bruder und für die Familie zu Fenerbahce",
-      "source": "transfermarkt",
-      "sentiment": -0.1
-    },
-    {
-      "title": "HSV verlängert mit Sportdirektor Costa",
+      "title": "Bayer Leverkusen: Rolfes schließt Winterwechsel von Tillman aus",
       "source": "transfermarkt",
       "sentiment": 0.4
     },
     {
-      "title": "Energie Cottbus: Topscorer Cigerci vor dem Aus – Erklärung von Wollitz",
+      "title": "BVB kassiert in Leipzig Dämpfer vor der Winterpause",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Klinsmann über Bayern-Krise, Zirkzee, BVB und deutsche Stürmer",
+      "title": "Premier League: Wirtz führt Liverpool zum Sieg gegen Tottenham",
       "source": "transfermarkt",
-      "sentiment": -0.7
+      "sentiment": -0.05
     },
     {
-      "title": "Thioune übers Träumen: \"Waren mit einem Bein in der zweiten Liga\"",
+      "title": "River Plate gewinnt Trofeo de Campeones gegen Belgrano - 2027 vier Superclásicos",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Jahmarie Nolan: Torontos jamaikanisches Wunderkind, das mit Del Piero verglichen wird",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "„Kann Träume nicht verbieten“: Magdeburg festigt  Platz 2 – Vereinsrekord eingestellt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Raum-Entscheidung kurz nach Weihnachten: „Muss schauen, was die Ziele des Vereins sind“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Aus Japan in die 3. Liga: Tolgay Arslan wird Geschäftsführer bei Waldhof Mannheim",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Von 1990 bis heute: Alle Persönlichkeiten des Jahres",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Die Liebe zum Spiel vereint: Da Costa setzt sich zum enttäuschten Hector",
+      "title": "Vincent Kompany ist die Persönlichkeit des Jahres 2026",
       "source": "kicker",
-      "sentiment": -0.7
+      "sentiment": 0
     },
     {
-      "title": "Vorzeitige Bescherung: HSV verlängert mit Costa",
+      "title": "Völlig losgelöst: Wie Werder den punktlosen Dezember einordnet",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Köln erhöht den Wechseldruck und sortiert Waldschmidt aus",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Gladbach droht Jubiläum: Wer noch öfter Letzter war - und wer noch nie",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wer überträgt Schalke 04 gegen Borussia Mönchengladbach live im TV und Stream?",
+      "source": "kicker",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Wer überträgt SC Freiburg gegen VfB Stuttgart live im TV und Stream?",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Demichelis glücklich: \"Unser bestes Spiel gegen den Ball\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Wollte nicht, dass es rauskommt\": Tietz begründet Polen-Absage",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wagners Entschuldigung an Münster: \"Sorry, ich habe es selbst gemerkt\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kompanys Jahr 2026: Titel, Menschlichkeit und ein Schock",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kettemann: \"Es braucht sehr viel, dass wir Geschichte schreiben\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Martinez zur Weihnachtsmeisterschaft: \"Das bedeutet nichts\"",
+      "source": "kicker",
+      "sentiment": 0.55
+    },
+    {
+      "title": "Raum über Vertrag: \"Ich war im Austausch mit Roger Schmidt\"",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "RB hat aufgedeckt, was es selbst hat liegen lassen",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Kovac hadert mit nicht gegebenem Elfmeter - Referee Schröder widerspricht",
       "source": "kicker",
       "sentiment": 0.45
     },
     {
-      "title": "Luxus und Problem: Gladbachs neue Kaderbreite",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Rekorde, Rekorde: Ein 19. Sieg für die Ewigkeit",
+      "title": "Baum: \"Tolle Momente, die wir mit dem Sieg noch toller gemacht haben\"",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
+      "title": "Polzin schildert Halbzeitansprache: \"Es waren tolle Worte von Loic\"",
       "source": "kicker",
       "sentiment": 0
-    },
-    {
-      "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem träumen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kompany erzählt von Krankenhaus: \"Am ersten Tag standen 30 Leute da\"",
-      "source": "kicker",
-      "sentiment": 0.53
-    },
-    {
-      "title": "\"Dann nehme ich es als Ostergeschenk\": Werder arbeitet am Füllkrug-Verbleib",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Kein Foul? Über diese Szene stritten Bayer- und SGE-Fans",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Nach erstmaligem Einsatz als Sechser: Brown spricht über seine Allrounder-Rolle",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Gnabry, Davies und Co.: Was die Rückkehrer den Bayern bringen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Fan-Protest in München: \"Übernehmt Verantwortung\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Hopps Rückzug kam auch für die TSG-Bosse \"überraschend\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Blessins Devise gegen Schalke: \"Kühler Kopf und heißes Herz\"",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Hoeneß über Undav-Diskussion: \"Das Ding muss jetzt ruhen\"",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
-      "source": "kicker",
-      "sentiment": -0.13
-    },
-    {
-      "title": "Muslic sorgt gegen Gladbach für Schalker Premiere",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Fischer über Amiris Kritik: \"Er hat den Nagel auf den Kopf getroffen\"",
-      "source": "kicker",
-      "sentiment": 0.05
     }
   ]
 }
