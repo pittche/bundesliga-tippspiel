@@ -1,152 +1,152 @@
 {
   "news": [
     {
-      "title": "RB Leipzig: Mintzlaff schließt Trainerwechsel aus",
+      "title": "Trainer Thorup über Union-Krise: Müssen uns selbst helfen",
       "source": "transfermarkt",
-      "sentiment": -0.15
+      "sentiment": -0.7
     },
     {
-      "title": "Eintracht Frankfurt hadert mit Elfmeter-Szene gegen Leverkusen",
+      "title": "RB Leipzig: Daran hakt ein fester Transfer von Christopher Nkunku",
       "source": "transfermarkt",
-      "sentiment": 0.5
+      "sentiment": 0.35
     },
     {
-      "title": "Bayer Leverkusen: Rolfes schließt Winterwechsel von Tillman aus",
+      "title": "TM-Tipprunde: Oppie neu an Spitze im Experten-Ranking – Sagte Köln-Remis exakt voraus",
       "source": "transfermarkt",
-      "sentiment": 0.4
+      "sentiment": 0.3
     },
     {
-      "title": "BVB kassiert in Leipzig Dämpfer vor der Winterpause",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Premier League: Wirtz führt Liverpool zum Sieg gegen Tottenham",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "River Plate gewinnt Trofeo de Campeones gegen Belgrano - 2027 vier Superclásicos",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Jahmarie Nolan: Torontos jamaikanisches Wunderkind, das mit Del Piero verglichen wird",
+      "title": "Stanislawski und Trulsen übernehmen Drochtersen/Assel – „Ein absoluter Glücksfall“",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "„Kann Träume nicht verbieten“: Magdeburg festigt  Platz 2 – Vereinsrekord eingestellt",
+      "title": "Darmstadt löst Vertrag von Dreskovic vorzeitig auf",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Raum-Entscheidung kurz nach Weihnachten: „Muss schauen, was die Ziele des Vereins sind“",
+      "title": "FC Bayern: Dante schwärmt von 4-Millionen-Talent Bastian Assomo",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Aus Japan in die 3. Liga: Tolgay Arslan wird Geschäftsführer bei Waldhof Mannheim",
+      "title": "Elf des 14. Spieltages: Meiste Stimmen für Kapitän Upamecano – 6 Neulinge um Ayhan",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "VfL Wolfsburg setzt weiter auf Strobl: Kein Trainerwechsel",
       "source": "transfermarkt",
       "sentiment": 0
     },
     {
-      "title": "Von 1990 bis heute: Alle Persönlichkeiten des Jahres",
+      "title": "Zweitliga-Trio um Hannover umwirbt HSV-Profi Amoako – Spielte nur 110 Minuten seit Wechsel",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "16 Gegentore in der Schlussphase: Gladbacher Einbruch einzigartig",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Der versteckte Nakuzola entpuppt sich als Mainzer Trumpf",
       "source": "kicker",
       "sentiment": 0
     },
     {
-      "title": "Vincent Kompany ist die Persönlichkeit des Jahres 2026",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Völlig losgelöst: Wie Werder den punktlosen Dezember einordnet",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Köln erhöht den Wechseldruck und sortiert Waldschmidt aus",
-      "source": "kicker",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Gladbach droht Jubiläum: Wer noch öfter Letzter war - und wer noch nie",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wer überträgt Schalke 04 gegen Borussia Mönchengladbach live im TV und Stream?",
-      "source": "kicker",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Wer überträgt SC Freiburg gegen VfB Stuttgart live im TV und Stream?",
+      "title": "Prinzip Ketchup-Flasche: Moreiras Schritt aus der Falle",
       "source": "kicker",
       "sentiment": 0.4
     },
     {
-      "title": "Demichelis glücklich: \"Unser bestes Spiel gegen den Ball\"",
+      "title": "Schalke gegen Werder Bremen wird im Free-TV übertragen",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "BVB-Aktie zurück im SDAX",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Herbe juristische Schlappe für die TSG Hoffenheim",
+      "source": "kicker",
+      "sentiment": -0.6
+    },
+    {
+      "title": "\"Er meinte, er sei ein Derby-Typ\": Gotos Ankündigung beim Kaffee-Date",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Wollte nicht, dass es rauskommt\": Tietz begründet Polen-Absage",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wagners Entschuldigung an Münster: \"Sorry, ich habe es selbst gemerkt\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kompanys Jahr 2026: Titel, Menschlichkeit und ein Schock",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kettemann: \"Es braucht sehr viel, dass wir Geschichte schreiben\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Martinez zur Weihnachtsmeisterschaft: \"Das bedeutet nichts\"",
-      "source": "kicker",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Raum über Vertrag: \"Ich war im Austausch mit Roger Schmidt\"",
+      "title": "Muslic über Blessin: \"Ich weiß, Alex kann es nicht hören\"",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "RB hat aufgedeckt, was es selbst hat liegen lassen",
+      "title": "21 Kalenderjahre in Folge zu treffen? Das schaffte nur einer",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Blessin: \"Jeder, der da mitziehen will, kann das gerne machen\"",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Schalke-Matchwinner Ayhan gesteht Ungehorsam",
       "source": "kicker",
       "sentiment": 0.5
     },
     {
-      "title": "Kovac hadert mit nicht gegebenem Elfmeter - Referee Schröder widerspricht",
+      "title": "Licht vertreibt Schatten: Der Jahresabschluss bringt es für Köln auf den Punkt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"So niedergeschlagen habe ich Blessin in Gladbach noch nicht erlebt\"",
+      "source": "kicker",
+      "sentiment": -0.27
+    },
+    {
+      "title": "Dauerbrenner Upamecano und fünf Debütanten: Die kicker-Elf des 14. Spieltags",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Wir haben uns verdammt nochmal den Arsch für diesen Klub aufzureißen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Herkulesaufgabe Klassenerhalt: \"Fans müssen sich deutliche Sorgen machen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "\"Darf kein bisschen weniger werden\": Schuster erklärt Freiburger Erfolg",
       "source": "kicker",
       "sentiment": 0.45
     },
     {
-      "title": "Baum: \"Tolle Momente, die wir mit dem Sieg noch toller gemacht haben\"",
+      "title": "\"Nackenschläge verarbeiten\": Hoeneß hofft auf Aufschwung nach Weihnachten",
       "source": "kicker",
-      "sentiment": 0.5
+      "sentiment": 0.6
     },
     {
-      "title": "Polzin schildert Halbzeitansprache: \"Es waren tolle Worte von Loic\"",
+      "title": "\"Demoralisierend\": Stuttgart verliert den Anschluss an die Champions League",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Thorups Ansage an Unions Mannschaft: \"Keiner kann uns helfen\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schusters Jubel mit Folgen: \"Meine Frau wird stinkig sein\"",
       "source": "kicker",
       "sentiment": 0
     }
