@@ -1,6 +1,116 @@
 {
   "news": [
     {
+      "title": "Bundesliga Talent Series: VfL Wolfsburg und Werder Bremen in Endrunde",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "FC Santos verkündet Verlängerung von Neymar",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Biereth Thema auf Schalke – Auch bei 1. FC Köln und HSV gehandelt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Sebastian Fisher: Ugandas Haaland kommt aus Schottland",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Erster Profivertrag: HSV bindet Eigengewächs Bissi Mouelle",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Bayer Leverkusen: Tim Oermann wechselt zum VfL Wolfsburg",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Toulouse-Profi Schmidt: „Wunsch, mich im Winter sportlich zu verändern“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Marktwerte Serie A: Como-Profi Paz neue Nr. 1 – Rekord für AS Roma",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Hertha BSC bemüht sich um Max Moerstedt von der TSG Hoffenheim",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Eintracht Frankfurt: Sportdirektor Hardung muss gehen – Chatzialexiou-Vertrauter in Startlöchern",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Winterpause verlängert: DFB sperrt Anton nach Tätlichkeit",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "VfB Stuttgart verlängert Zusammenarbeit mit Sportfive langfristig",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Die Nummer 22 und der Traumstart im HSV-Trikot",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Neymar verlängert bei Santos - Eichner winkt neuer Job",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Wolfsburg und Werder qualifizieren sich für Finalserie der U-21-Liga",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Die Causa Claude-Maurice - und das trügerische Lächeln",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Costas Aufträge nach dem neuen Vertrag",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Talfahrt hat Folgen: Union nimmt umfassende Änderungen am Staff vor",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Lynen bei Werder: Wieder eine Bank oder zurück auf die Bank?",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Tabellenrechner: Wer gewinnt das packende Rennen um die Meisterschaft?",
+      "source": "kicker",
+      "sentiment": 0.55
+    },
+    {
+      "title": "Blessin erhält Rückendeckung - und spricht über mögliche Neuzugänge",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Wie Doans Formtief die Diskussion um die Eintracht-Offensive neu befeuert",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Trainer Thorup über Union-Krise: Müssen uns selbst helfen",
       "source": "transfermarkt",
       "sentiment": -0.7
@@ -38,116 +148,6 @@
     {
       "title": "VfL Wolfsburg setzt weiter auf Strobl: Kein Trainerwechsel",
       "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Zweitliga-Trio um Hannover umwirbt HSV-Profi Amoako – Spielte nur 110 Minuten seit Wechsel",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "16 Gegentore in der Schlussphase: Gladbacher Einbruch einzigartig",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Der versteckte Nakuzola entpuppt sich als Mainzer Trumpf",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Prinzip Ketchup-Flasche: Moreiras Schritt aus der Falle",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Schalke gegen Werder Bremen wird im Free-TV übertragen",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "BVB-Aktie zurück im SDAX",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Herbe juristische Schlappe für die TSG Hoffenheim",
-      "source": "kicker",
-      "sentiment": -0.6
-    },
-    {
-      "title": "\"Er meinte, er sei ein Derby-Typ\": Gotos Ankündigung beim Kaffee-Date",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Muslic über Blessin: \"Ich weiß, Alex kann es nicht hören\"",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "21 Kalenderjahre in Folge zu treffen? Das schaffte nur einer",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Blessin: \"Jeder, der da mitziehen will, kann das gerne machen\"",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Schalke-Matchwinner Ayhan gesteht Ungehorsam",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Licht vertreibt Schatten: Der Jahresabschluss bringt es für Köln auf den Punkt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"So niedergeschlagen habe ich Blessin in Gladbach noch nicht erlebt\"",
-      "source": "kicker",
-      "sentiment": -0.27
-    },
-    {
-      "title": "Dauerbrenner Upamecano und fünf Debütanten: Die kicker-Elf des 14. Spieltags",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Wir haben uns verdammt nochmal den Arsch für diesen Klub aufzureißen\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Herkulesaufgabe Klassenerhalt: \"Fans müssen sich deutliche Sorgen machen\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Darf kein bisschen weniger werden\": Schuster erklärt Freiburger Erfolg",
-      "source": "kicker",
-      "sentiment": 0.45
-    },
-    {
-      "title": "\"Nackenschläge verarbeiten\": Hoeneß hofft auf Aufschwung nach Weihnachten",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "\"Demoralisierend\": Stuttgart verliert den Anschluss an die Champions League",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Thorups Ansage an Unions Mannschaft: \"Keiner kann uns helfen\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schusters Jubel mit Folgen: \"Meine Frau wird stinkig sein\"",
-      "source": "kicker",
       "sentiment": 0
     }
   ]
