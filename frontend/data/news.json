@@ -1,6 +1,111 @@
 {
   "news": [
     {
+      "title": "Wertvollste Zweitliga-Spieler: Dzodic holt Nürnbergs Zoma ein",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Klopp über Musiala-Comeback beim DFB: „Ich kann auch warten, das ist kein Problem“",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Lazio gewinnt Supercup gegen Inter – Erster Titel seit exakt 7 Jahren",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "1. FC Nürnberg: Ferro verkündet Obradovich-Transfer zum FCN",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Jorge Domínguez: Debüt mit 16, Karriereknick mit 17 – Simeone sieht „Schlüsselspieler“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Hannover 96: Ruhr spricht über Wintertransfers und Marktwertverlust",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Ex-KSC-Trainer Eichner vor Engagement beim FC Basel – Wiedersehen mit Kreuzer",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Finn Porath wechselt von Schalke zum VfL Osnabrück",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Karlsruher SC: Fink ist neuer KSC-Trainer – Senft freigestellt",
+      "source": "transfermarkt",
+      "sentiment": -0.8
+    },
+    {
+      "title": "Gladbachs 30-Mio.-Talent Wael Mohya über sein Gehalt und Taschengeld",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Früherer Eintracht-Präsident Ohms ist tot",
+      "source": "kicker",
+      "sentiment": 0.07
+    },
+    {
+      "title": "Teuchert vor Zweitliga-Rückkehr - Schalke gibt Porath ab",
+      "source": "kicker",
+      "sentiment": 0.37
+    },
+    {
+      "title": "Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein",
+      "source": "kicker",
+      "sentiment": -0.2
+    },
+    {
+      "title": "\"Intensives Jahr mit kleinem Downer\": Laimer ist Fußballer des Jahres in Österreich",
+      "source": "kicker",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Ein Treffer vom Mittelkreis, über den sich nur der Gegner freut",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Ein Plan mit Haken: Leipzig forciert Leih-Abbruch von Bitshiabu",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Nächste Etappe in Richtung Comeback: Neuer steht wieder auf dem Platz",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Teenie-Flut beim BVB, abfallendes VfB-Trio: 18 besondere Fakten zu den Bundesligisten",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Krawalle vor dem Derby: Schalke nennt erste Erkenntnisse und ändert sein Sicherheitskonzept",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Nach Krösche: Frankfurt trennt sich auch von Sportdirektor Hardung",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Frankfurt muss gegen Schalke auf Baum verzichten",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Bundesliga Talent Series: VfL Wolfsburg und Werder Bremen in Endrunde",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -42,111 +147,6 @@
     },
     {
       "title": "Hertha BSC bemüht sich um Max Moerstedt von der TSG Hoffenheim",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Eintracht Frankfurt: Sportdirektor Hardung muss gehen – Chatzialexiou-Vertrauter in Startlöchern",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Winterpause verlängert: DFB sperrt Anton nach Tätlichkeit",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "VfB Stuttgart verlängert Zusammenarbeit mit Sportfive langfristig",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Die Nummer 22 und der Traumstart im HSV-Trikot",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Neymar verlängert bei Santos - Eichner winkt neuer Job",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Wolfsburg und Werder qualifizieren sich für Finalserie der U-21-Liga",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Die Causa Claude-Maurice - und das trügerische Lächeln",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Costas Aufträge nach dem neuen Vertrag",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Talfahrt hat Folgen: Union nimmt umfassende Änderungen am Staff vor",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Lynen bei Werder: Wieder eine Bank oder zurück auf die Bank?",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Tabellenrechner: Wer gewinnt das packende Rennen um die Meisterschaft?",
-      "source": "kicker",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Blessin erhält Rückendeckung - und spricht über mögliche Neuzugänge",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Wie Doans Formtief die Diskussion um die Eintracht-Offensive neu befeuert",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Trainer Thorup über Union-Krise: Müssen uns selbst helfen",
-      "source": "transfermarkt",
-      "sentiment": -0.7
-    },
-    {
-      "title": "RB Leipzig: Daran hakt ein fester Transfer von Christopher Nkunku",
-      "source": "transfermarkt",
-      "sentiment": 0.35
-    },
-    {
-      "title": "TM-Tipprunde: Oppie neu an Spitze im Experten-Ranking – Sagte Köln-Remis exakt voraus",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Stanislawski und Trulsen übernehmen Drochtersen/Assel – „Ein absoluter Glücksfall“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Darmstadt löst Vertrag von Dreskovic vorzeitig auf",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern: Dante schwärmt von 4-Millionen-Talent Bastian Assomo",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Elf des 14. Spieltages: Meiste Stimmen für Kapitän Upamecano – 6 Neulinge um Ayhan",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "VfL Wolfsburg setzt weiter auf Strobl: Kein Trainerwechsel",
       "source": "transfermarkt",
       "sentiment": 0
     }
