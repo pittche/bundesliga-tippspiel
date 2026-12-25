@@ -1,6 +1,91 @@
 {
   "news": [
     {
+      "title": "Chelsea verlängert mit Penders bis 2033 – Wertvollste Nr. 2 der Welt",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Interview: Ex-Bayer Thorsten Fink über ein Schalke-Angebot und Zoff mit Hoeneß",
+      "source": "transfermarkt",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Arsenal prüft Wintertransfer von Real Madrids Vinicius Junior",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "100 wertvollste Spieler der Welt mit deutschem Sextett um Nmecha & Wirtz",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Fortuna Düsseldorf befördert Trainer Langeneke – Zwei Siege aus acht Ligaspielen",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Krebserkrankung bei Clement: Ex-Stuttgarter Tomasson springt als Norwich-Trainer ein",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Bundesliga-Jahrestabelle 2026: BVB näher an Bayern, HSV vor Werder",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Hansa Rostock: Ikone Lange über juckende Trikots, Bundesliga-Aufstieg & Hollerbach",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Treffsicherste Deutsche 2026: Tresoldi überragt – Moukoko & Brandt vor Wirtz & Woltemade",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Kritik am Bayer-Kader? Rolfes: \"Erinnert mich ein wenig an den Herbst 2022\"",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Diese 20 Bundesliga-Spieler hatten 2026 den besten kicker-Notenschnitt",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Vier Wechsel möglich: Jetzt dein Managerspiel-Team optimieren",
+      "source": "kicker",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Tor geklaut, Elfmeterpunkt verschwunden: Die kuriosesten Schnee-Spiele in Deutschland",
+      "source": "kicker",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Richarlison wechselt in die Türkei - Norwich ersetzt erkrankten Coach - Verlässt Juranovic Union?",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Früherer HSV-Profi Soler verstorben",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Verdorbene Weihnachten für Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen müssen",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "3. Liga: Leon Bell Bell unterschreibt bei Jahn Regensburg",
       "source": "transfermarkt",
       "sentiment": 0
@@ -64,91 +149,6 @@
       "title": "Im Video: Union-Fans treffen sich zum Weihnachtssingen",
       "source": "kicker",
       "sentiment": 0
-    },
-    {
-      "title": "Alle Infos zum Winter-Transferfenster - und was im Europapokal gilt",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Grüll und Werder: Im Gleichschritt aus dem Tritt geraten",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "\"Einer der besten Trainer der Bundesliga\": Wehrle kündigt Vertragsgespräche mit Hoeneß an",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Tahs Kritik wegen Musiala: Bayern-Bosse \"könnten sich entschuldigen\"",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Barry bleibt Tuchel-Assistent - 110-Millionen-Euro-Klausel für Prestianni",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Wertvollste Zweitliga-Spieler: Dzodic holt Nürnbergs Zoma ein",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Klopp über Musiala-Comeback beim DFB: „Ich kann auch warten, das ist kein Problem“",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Lazio gewinnt Supercup gegen Inter – Erster Titel seit exakt 7 Jahren",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "1. FC Nürnberg: Ferro verkündet Obradovich-Transfer zum FCN",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Jorge Domínguez: Debüt mit 16, Karriereknick mit 17 – Simeone sieht „Schlüsselspieler“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Hannover 96: Ruhr spricht über Wintertransfers und Marktwertverlust",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Ex-KSC-Trainer Eichner vor Engagement beim FC Basel – Wiedersehen mit Kreuzer",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Finn Porath wechselt von Schalke zum VfL Osnabrück",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Karlsruher SC: Fink ist neuer KSC-Trainer – Senft freigestellt",
-      "source": "transfermarkt",
-      "sentiment": -0.8
-    },
-    {
-      "title": "Gladbachs 30-Mio.-Talent Wael Mohya über sein Gehalt und Taschengeld",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Früherer Eintracht-Präsident Ohms ist tot",
-      "source": "kicker",
-      "sentiment": 0.07
     }
   ]
 }
