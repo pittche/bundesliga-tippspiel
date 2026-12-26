@@ -1,6 +1,76 @@
 {
   "news": [
     {
+      "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Treffsicherste Deutsche 2026: Tresoldi überragt – Moukoko & Brandt vor Wirtz & Woltemade",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Als der HSV Ruud van Nistelrooys Real Madrid-Traum platzen ließ",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Ex-Europameister Insigne verlängert bei Sampdoria - Bei Vertragsende 37 Jahre alt",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Waldhofs Boyd erklärt Wechsel von Kaiserslautern zum Erzrivalen",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Calhanoglu-Deal: Inter-Boss betont Wunsch – Maßnahmen gegen Verletzungsanfälligkeit",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "BVB-Juwel scheitert: Rückblick auf Talente-Kalender 2021 nach 5 Jahren",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Van-Bronckhorst-Nachfolger an Weihnachten: Feyenoord präsentiert Trainer Jansen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Romelu Lukaku will Fenerbahce im Winter schon wieder verlassen",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Transparenzoffensive in Schweden: Allsvenskan-Klubs wollen Transferzahlen veröffentlichen",
+      "source": "transfermarkt",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Kehrt Ducksch in die Bundesliga zurück? - Neuer Coach bei Feyenoord",
+      "source": "kicker",
+      "sentiment": 0.33
+    },
+    {
+      "title": "Diese 19 Partien erhielten 2026 die kicker-Spielnote 1",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schwarz-Weiß-Denken bei Karl hilft niemandem",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Imposant, aufwendig, kreativ: Die Choreos des Jahres 2026",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Chelsea verlängert mit Penders bis 2033 – Wertvollste Nr. 2 der Welt",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -77,76 +147,6 @@
     },
     {
       "title": "Früherer HSV-Profi Soler verstorben",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Verdorbene Weihnachten für Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen müssen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "3. Liga: Leon Bell Bell unterschreibt bei Jahn Regensburg",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "VfB Stuttgart will mit Trainer Sebastian Hoeneß trotz Krise verlängern",
-      "source": "transfermarkt",
-      "sentiment": -0.7
-    },
-    {
-      "title": "Marktwerte Griechenland: Ortega verliert – Jović auf Vierjahreshoch",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Ronaldo trifft bei Al-Nassrs Triumph im Saudi Super Cup – 1.000-Tore-Marke rückt näher",
-      "source": "transfermarkt",
-      "sentiment": 0.55
-    },
-    {
-      "title": "9-stellige Ausstiegsklausel: Prestianni verlängert Vertrag bei Benfica – Wertvollster Profi",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Oliver Boast: Der nächste Harry Kane bei Tottenham?",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Unternehmer Maschmeyer hilft Drittliga-Schlusslicht Havelse: „Nicht tatenlos zusehen“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Zweitliga-Jahrestabelle: Hertha BSC mit zwei Gesichtern – KSC & Fürth knapp vor Schalke",
-      "source": "transfermarkt",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Skela über Frankfurts Reutlingen-Drama und Kahns kalte Schulter",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "BVB-Streichliste: Diese sechs Profis könnten Dortmund verlassen",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Schnellstes Tor und jüngster Profi: Zwölf Fragen zu zwölf Monaten Bundesliga",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Unvergessene Szene: Thiagos Pass zum Weihnachtsmann",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Im Video: Union-Fans treffen sich zum Weihnachtssingen",
       "source": "kicker",
       "sentiment": 0
     }
