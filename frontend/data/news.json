@@ -1,6 +1,86 @@
 {
   "news": [
     {
+      "title": "Boxing Day: Brighton mit Kantersieg bei Fulham vorerst auf Platz 2",
+      "source": "transfermarkt",
+      "sentiment": 0.57
+    },
+    {
+      "title": "FC Bayern prüft Transfer von Marcus Rashford von Manchester United",
+      "source": "transfermarkt",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Notoperation: Al-Hilals Trainer Inzaghi plagt der Blinddarm",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Manchester City: Donnarumma droht nach erneuten Patzern ein Bankplatz",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "1. FC Köln will Rav van den Berg im Winter auf Leihbasis abgeben",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Fulham-Fans fordern Arbeloa-Aus: „Gefühl, dass es nicht meine Mannschaft und Spieler sind“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Alejandro Garnacho will Aston Villa verlassen – Emery bestätigt Wechselwunsch",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Romelu Lukaku will Fenerbahce im Winter schon wieder verlassen",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "US Lecce verpflichtet Antonio Calabro nach Absage von Bonucci",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Hertha-Kapitän Brekalo will ungeschlagen bleiben: „Einen solchen Lauf nirgends erlebt“",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Leverkusen stellt die meisten und den Top-Spieler: Die Top 10 des Interactive-Managerspiels",
+      "source": "kicker",
+      "sentiment": 0.4
+    },
+    {
+      "title": "#KickHate: Im \"Umschaltspiel\" gegen Hass und Hetze im Fußball-Netz",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Co-Trainer und Schneeräumer: Als Gerland zum Greenkeeper wurde",
+      "source": "kicker",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Gladbach wäre im gesicherten Mittelfeld: Die xG-Tabelle der Bundesliga",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Beschäftigen sich die Bayern mit Rashford? - Garnacho \"will gehen\"",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Füllkrug: \"Das war schon immer eine meiner großen Stärken\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -67,86 +147,6 @@
     },
     {
       "title": "Imposant, aufwendig, kreativ: Die Choreos des Jahres 2026",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Chelsea verlängert mit Penders bis 2033 – Wertvollste Nr. 2 der Welt",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Interview: Ex-Bayer Thorsten Fink über ein Schalke-Angebot und Zoff mit Hoeneß",
-      "source": "transfermarkt",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Arsenal prüft Wintertransfer von Real Madrids Vinicius Junior",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "100 wertvollste Spieler der Welt mit deutschem Sextett um Nmecha & Wirtz",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Fortuna Düsseldorf befördert Trainer Langeneke – Zwei Siege aus acht Ligaspielen",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Krebserkrankung bei Clement: Ex-Stuttgarter Tomasson springt als Norwich-Trainer ein",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bundesliga-Jahrestabelle 2026: BVB näher an Bayern, HSV vor Werder",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Hansa Rostock: Ikone Lange über juckende Trikots, Bundesliga-Aufstieg & Hollerbach",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Treffsicherste Deutsche 2026: Tresoldi überragt – Moukoko & Brandt vor Wirtz & Woltemade",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Kritik am Bayer-Kader? Rolfes: \"Erinnert mich ein wenig an den Herbst 2022\"",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Diese 20 Bundesliga-Spieler hatten 2026 den besten kicker-Notenschnitt",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Vier Wechsel möglich: Jetzt dein Managerspiel-Team optimieren",
-      "source": "kicker",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Tor geklaut, Elfmeterpunkt verschwunden: Die kuriosesten Schnee-Spiele in Deutschland",
-      "source": "kicker",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Richarlison wechselt in die Türkei - Norwich ersetzt erkrankten Coach - Verlässt Juranovic Union?",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Früherer HSV-Profi Soler verstorben",
       "source": "kicker",
       "sentiment": 0
     }
