@@ -1,6 +1,86 @@
 {
   "news": [
     {
+      "title": "FC Bayern dran: Pochettino will Rashford bei Manchester United halten",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Hannover 96: Christian TItz wird Trainer bei Europa-League-Klub NEC Nijmegen",
+      "source": "transfermarkt",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Schalke verdient mit: Villarreal vor Hamache-Transfer",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Ex-KSC-Trainer Christian Eichner unterschreibt beim FC Basel",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Valdez: Aus ärmlichen Verhältnissen zum Doublesieger bei Werder Bremen",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "BVB beobachtet Lazio Roms Marktwert-Gewinner Reda Belahyane",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Dirk Schuster verlässt Torpedo Kutaisi in Georgien nach zwei Jahren",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "DFB verliert Bayern-Leihgabe Arijon Ibrahimovic an Kosovo",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "3. Liga: MSV Duisburg holt Sanoussy Ba von Eintracht Braunschweig",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Greuther Fürth trennt sich von Trainer Vogel – Finale Gespräche mit Nachfolger",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Brekalo führt die Punkteliste der 2. Liga an - Viktoria Köln dominiert in Liga 3",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "De-Bruyne-Transfer vor dem Abschluss? - PSG angeblich heiß auf Yildiz",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Trotz Klausel: Stark auf Werder-Abschiedstour",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Als der VfB im Schneetreiben von Nürnberg unterging",
+      "source": "kicker",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Titel, Triumphe, Dramen: Warum Bayerns Jahr \"okay\" war",
+      "source": "kicker",
+      "sentiment": 0.65
+    },
+    {
+      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Boxing Day: Brighton mit Kantersieg bei Fulham vorerst auf Platz 2",
       "source": "transfermarkt",
       "sentiment": 0.57
@@ -67,86 +147,6 @@
     },
     {
       "title": "Gladbach wäre im gesicherten Mittelfeld: Die xG-Tabelle der Bundesliga",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Beschäftigen sich die Bayern mit Rashford? - Garnacho \"will gehen\"",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Füllkrug: \"Das war schon immer eine meiner großen Stärken\"",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Aston Villa verlängert mit Buendía – Goretzka fällt wochenlang aus",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Treffsicherste Deutsche 2026: Tresoldi überragt – Moukoko & Brandt vor Wirtz & Woltemade",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Als der HSV Ruud van Nistelrooys Real Madrid-Traum platzen ließ",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Ex-Europameister Insigne verlängert bei Sampdoria - Bei Vertragsende 37 Jahre alt",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Waldhofs Boyd erklärt Wechsel von Kaiserslautern zum Erzrivalen",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Calhanoglu-Deal: Inter-Boss betont Wunsch – Maßnahmen gegen Verletzungsanfälligkeit",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "BVB-Juwel scheitert: Rückblick auf Talente-Kalender 2021 nach 5 Jahren",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Van-Bronckhorst-Nachfolger an Weihnachten: Feyenoord präsentiert Trainer Jansen",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Romelu Lukaku will Fenerbahce im Winter schon wieder verlassen",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Transparenzoffensive in Schweden: Allsvenskan-Klubs wollen Transferzahlen veröffentlichen",
-      "source": "transfermarkt",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Kehrt Ducksch in die Bundesliga zurück? - Neuer Coach bei Feyenoord",
-      "source": "kicker",
-      "sentiment": 0.33
-    },
-    {
-      "title": "Diese 19 Partien erhielten 2026 die kicker-Spielnote 1",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schwarz-Weiß-Denken bei Karl hilft niemandem",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Imposant, aufwendig, kreativ: Die Choreos des Jahres 2026",
       "source": "kicker",
       "sentiment": 0
     }
