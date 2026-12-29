@@ -1,6 +1,91 @@
 {
   "news": [
     {
+      "title": "Terzic kann sich Bundesliga-Rückkehr „irgendwann“ vorstellen – Von Bilbao beeindruckt",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "RB Leipzig: Schäfer erklärt Stand bei Raum & Baku - Wintertransfers?",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Ex-FC Bayern-Profi Renato Sanches vor Wechsel nach Uruguay",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Nigerias Rekordspieler Ahmed Musa wechselt mit 34 nach Nepal",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Everton bietet für Stefano Marino: SC Paderborn fordert 5 Millionen mehr",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Besiktas bereitet 2. Angebot für Hadj Moussa vor – Weiter unter Feyenoords Preisvorstellung",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Real Madrid: Talent Pitarch vor Wechsel zu Racing Santander",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Tottenham-Trainer De Zerbi übt scharfe Kritik an Omar Marmoush",
+      "source": "transfermarkt",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Eintracht Frankfurt in Gesprächen mit Serie-B-Verteidiger Ruggeri",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Mainz 05: Delegation reiste nach Japan – Okazaki vermittelte",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Bayern Erster, Freiburg knapp vor dem VfB: Die Jahrestabelle der Bundesliga",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Schaut Everton nach Paderborn? - Möglicher Trainerwechsel in der Premier League",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Stage, Weiser & Co.: Wer bei Werder wann zurückerwartet wird",
+      "source": "kicker",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Die Schneeschlacht vom Millerntor",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Brown: Tore, viele Positionen - und ein kleiner Makel",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Fischers Frühstart und die Risiko-Abwägung im Fall Kohr",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "FC Bayern dran: Pochettino will Rashford bei Manchester United halten",
       "source": "transfermarkt",
       "sentiment": 0
@@ -61,92 +146,7 @@
       "sentiment": 0.35
     },
     {
-      "title": "Trotz Klausel: Stark auf Werder-Abschiedstour",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Als der VfB im Schneetreiben von Nürnberg unterging",
-      "source": "kicker",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Titel, Triumphe, Dramen: Warum Bayerns Jahr \"okay\" war",
-      "source": "kicker",
-      "sentiment": 0.65
-    },
-    {
-      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Boxing Day: Brighton mit Kantersieg bei Fulham vorerst auf Platz 2",
-      "source": "transfermarkt",
-      "sentiment": 0.57
-    },
-    {
-      "title": "FC Bayern prüft Transfer von Marcus Rashford von Manchester United",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Notoperation: Al-Hilals Trainer Inzaghi plagt der Blinddarm",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Manchester City: Donnarumma droht nach erneuten Patzern ein Bankplatz",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "1. FC Köln will Rav van den Berg im Winter auf Leihbasis abgeben",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Fulham-Fans fordern Arbeloa-Aus: „Gefühl, dass es nicht meine Mannschaft und Spieler sind“",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Alejandro Garnacho will Aston Villa verlassen – Emery bestätigt Wechselwunsch",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Romelu Lukaku will Fenerbahce im Winter schon wieder verlassen",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "US Lecce verpflichtet Antonio Calabro nach Absage von Bonucci",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Hertha-Kapitän Brekalo will ungeschlagen bleiben: „Einen solchen Lauf nirgends erlebt“",
-      "source": "transfermarkt",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Leverkusen stellt die meisten und den Top-Spieler: Die Top 10 des Interactive-Managerspiels",
-      "source": "kicker",
-      "sentiment": 0.4
-    },
-    {
-      "title": "#KickHate: Im \"Umschaltspiel\" gegen Hass und Hetze im Fußball-Netz",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Co-Trainer und Schneeräumer: Als Gerland zum Greenkeeper wurde",
-      "source": "kicker",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Gladbach wäre im gesicherten Mittelfeld: Die xG-Tabelle der Bundesliga",
+      "title": "Eine Ode an den orangefarbenen Ball: Zwischen Kult und Nostalgie",
       "source": "kicker",
       "sentiment": 0
     }
