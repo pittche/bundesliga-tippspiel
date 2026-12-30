@@ -1,6 +1,76 @@
 {
   "news": [
     {
+      "title": "Teuchert vor Transfer zu Darmstadt 98 – Schlechteste Offensive der 2. Liga",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Nach Hamache-Ankunft: Transfer von Akhomach perfekt – Wird für Valencia zum Schnäppchen",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Gianluigi Donnarumma bei Manchester City auf Bank verbannt",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Berti Vogts wird 80: Der Rekord-Dauerbrenner der Bundesliga",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Ex-Schalke-Profi Christopher Antwi-Adjei zu Fortuna Düsseldorf?",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "TM-Quiz: Teste dein Wissen in 10 Fragen über das Fußballjahr 2026",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Braunschweig lässt Kaufoption für Mijatovic verstreichen – Rückkehr nach New York",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Energie Cottbus: Cigerci vor schnellem Abgang – Neuzugänge erwartet",
+      "source": "transfermarkt",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Borussia Mönchengladbach vor Transfer von Martin Vitik vom FC Bologna",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Juventus: DFB-Stürmer Nick Woltemade kann sich Verbleib vorstellen",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Die Jahresbilanz 2026: Bayern macht's wieder dreistellig - aber stellt nicht den Top-Torjäger",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Vitik auf Gladbachs Zettel - Wechselt Lukaku erstmals nach Spanien?",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "\"Mit einem Zehner zu Aldi\": Die Sprüche des Sportjahres 2026",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Erneuter Rückschlag für Bayerns Torwarttalent Prescott",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Terzic kann sich Bundesliga-Rückkehr „irgendwann“ vorstellen – Von Bilbao beeindruckt",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -79,76 +149,6 @@
       "title": "Brown: Tore, viele Positionen - und ein kleiner Makel",
       "source": "kicker",
       "sentiment": 0.6
-    },
-    {
-      "title": "Fischers Frühstart und die Risiko-Abwägung im Fall Kohr",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Bayern dran: Pochettino will Rashford bei Manchester United halten",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Hannover 96: Christian TItz wird Trainer bei Europa-League-Klub NEC Nijmegen",
-      "source": "transfermarkt",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Schalke verdient mit: Villarreal vor Hamache-Transfer",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Ex-KSC-Trainer Christian Eichner unterschreibt beim FC Basel",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Valdez: Aus ärmlichen Verhältnissen zum Doublesieger bei Werder Bremen",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "BVB beobachtet Lazio Roms Marktwert-Gewinner Reda Belahyane",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Dirk Schuster verlässt Torpedo Kutaisi in Georgien nach zwei Jahren",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "DFB verliert Bayern-Leihgabe Arijon Ibrahimovic an Kosovo",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "3. Liga: MSV Duisburg holt Sanoussy Ba von Eintracht Braunschweig",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Greuther Fürth trennt sich von Trainer Vogel – Finale Gespräche mit Nachfolger",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Brekalo führt die Punkteliste der 2. Liga an - Viktoria Köln dominiert in Liga 3",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "De-Bruyne-Transfer vor dem Abschluss? - PSG angeblich heiß auf Yildiz",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Eine Ode an den orangefarbenen Ball: Zwischen Kult und Nostalgie",
-      "source": "kicker",
-      "sentiment": 0
     }
   ]
 }
