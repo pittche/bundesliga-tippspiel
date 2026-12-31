@@ -1,6 +1,91 @@
 {
   "news": [
     {
+      "title": "Marktwert mit 31 gesteigert: Leistungsträger Hermoso verlängert bei AS Roma",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Eintracht Braunschweig: Rapids Ahoussou fällt durch Medizincheck",
+      "source": "transfermarkt",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Bristol City verpflichtet Ex-Arsenal-Profi Ramsey von Oxford",
+      "source": "transfermarkt",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Nowotny über Real Madrid, Arsenal und Bayer Leverkusens verpasstes Triple",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Wirtz glänzt bei starkem Liverpool-Comeback – Arsenal baut Vorsprung aus",
+      "source": "transfermarkt",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Lasse Günther mit DFB-Traum: Warum SV Elversberg statt Werder Bremen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Bayern-Kandidat Rashford macht sich bei Manchester United unverzichtbar",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Bundesliga-Wandervogel Polter: Vollrausch bei Union und machtlos auf Schalke",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Weltweite Torjäger 2026: Ex-FCA-Flopp Beljo vor Haaland, Kane die Nr. 1",
+      "source": "transfermarkt",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Mainz 05: Hollerbach erneut schwer verletzt - Saison beendet",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Bittere Parallele: Hollerbach fehlt Mainz bis Saisonende",
+      "source": "kicker",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
+      "source": "kicker",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Krank, verletzt, ausgebremst: Der Stand bei Leverkusens Jungprofis",
+      "source": "kicker",
+      "sentiment": 0.13
+    },
+    {
+      "title": "Nach Botafogo-Abstieg: Neue Situation für Hoffenheims Chaves",
+      "source": "kicker",
+      "sentiment": -0.7
+    },
+    {
+      "title": "PSG plant Angebot für Yildiz - Vitik im Anflug auf Gladbach - Lukaku nach Spanien?",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Bolognas Vitik auf dem Sprung nach Gladbach",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Kein Einsatz seit September: Union und Juranovic lösen Vertrag auf",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
       "title": "Teuchert vor Transfer zu Darmstadt 98 – Schlechteste Offensive der 2. Liga",
       "source": "transfermarkt",
       "sentiment": 0.3
@@ -64,91 +149,6 @@
       "title": "\"Mit einem Zehner zu Aldi\": Die Sprüche des Sportjahres 2026",
       "source": "kicker",
       "sentiment": 0
-    },
-    {
-      "title": "Erneuter Rückschlag für Bayerns Torwarttalent Prescott",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Terzic kann sich Bundesliga-Rückkehr „irgendwann“ vorstellen – Von Bilbao beeindruckt",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "RB Leipzig: Schäfer erklärt Stand bei Raum & Baku - Wintertransfers?",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Ex-FC Bayern-Profi Renato Sanches vor Wechsel nach Uruguay",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Nigerias Rekordspieler Ahmed Musa wechselt mit 34 nach Nepal",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "FC Everton bietet für Stefano Marino: SC Paderborn fordert 5 Millionen mehr",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Besiktas bereitet 2. Angebot für Hadj Moussa vor – Weiter unter Feyenoords Preisvorstellung",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Real Madrid: Talent Pitarch vor Wechsel zu Racing Santander",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Tottenham-Trainer De Zerbi übt scharfe Kritik an Omar Marmoush",
-      "source": "transfermarkt",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Eintracht Frankfurt in Gesprächen mit Serie-B-Verteidiger Ruggeri",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Mainz 05: Delegation reiste nach Japan – Okazaki vermittelte",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayern Erster, Freiburg knapp vor dem VfB: Die Jahrestabelle der Bundesliga",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Schaut Everton nach Paderborn? - Möglicher Trainerwechsel in der Premier League",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Stage, Weiser & Co.: Wer bei Werder wann zurückerwartet wird",
-      "source": "kicker",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Die Schneeschlacht vom Millerntor",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Brown: Tore, viele Positionen - und ein kleiner Makel",
-      "source": "kicker",
-      "sentiment": 0.6
     }
   ]
 }
