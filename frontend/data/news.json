@@ -1,6 +1,71 @@
 {
   "news": [
     {
+      "title": "Friedlicher Abschied von Manchester United: JJ Gabriel unterschreibt bei Real Madrid",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Wir wünschen ein frohes neues Jahr 2027!",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Vollste Fußballstadien 2026: BVB weltweit vorne, Schalke in Top-10",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern: Hoeneß legt mit Musiala-Aussagen nach – „War notwendig“",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Transfertheater: Als Leon Goretzka den VfL Bochum für Schalke verklagte",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Real Madrid bestätigt schwere Endrick-Verletzung – Auch Torhüter Courtois muss pausieren",
+      "source": "transfermarkt",
+      "sentiment": -0.4
+    },
+    {
+      "title": "VfB Stuttgarts Führich lehnt ab: Fenerbahce buhlt um Quintett mit Marktwert von 122 Millionen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "VfB Stuttgart beendet Leihe von Arévalo vorzeitig: Ohne Einsatz für Estrela Amadora",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "SV Elversberg ohne Wechselkandidat Pfeiffer ins Trainingslager",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Darmstadt 98 verpflichtet vereinslosen Teuchert",
+      "source": "transfermarkt",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Hoeneß verteidigt Aussagen zu Musiala: Ansprechen war \"notwendig\"",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "FC Bayern führt zum Jahreswechsel zwei UEFA-Rankings an",
+      "source": "kicker",
+      "sentiment": 0.5
+    },
+    {
+      "title": "VfB bricht Arevalo-Leihe ab - Bayern spricht mit Liverpool wegen Ngumoha",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
       "title": "Marktwert mit 31 gesteigert: Leistungsträger Hermoso verlängert bei AS Roma",
       "source": "transfermarkt",
       "sentiment": 0.4
@@ -82,71 +147,6 @@
     },
     {
       "title": "Kein Einsatz seit September: Union und Juranovic lösen Vertrag auf",
-      "source": "kicker",
-      "sentiment": 0
-    },
-    {
-      "title": "Teuchert vor Transfer zu Darmstadt 98 – Schlechteste Offensive der 2. Liga",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Nach Hamache-Ankunft: Transfer von Akhomach perfekt – Wird für Valencia zum Schnäppchen",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Gianluigi Donnarumma bei Manchester City auf Bank verbannt",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Berti Vogts wird 80: Der Rekord-Dauerbrenner der Bundesliga",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Ex-Schalke-Profi Christopher Antwi-Adjei zu Fortuna Düsseldorf?",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "TM-Quiz: Teste dein Wissen in 10 Fragen über das Fußballjahr 2026",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Braunschweig lässt Kaufoption für Mijatovic verstreichen – Rückkehr nach New York",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Energie Cottbus: Cigerci vor schnellem Abgang – Neuzugänge erwartet",
-      "source": "transfermarkt",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Borussia Mönchengladbach vor Transfer von Martin Vitik vom FC Bologna",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Juventus: DFB-Stürmer Nick Woltemade kann sich Verbleib vorstellen",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Die Jahresbilanz 2026: Bayern macht's wieder dreistellig - aber stellt nicht den Top-Torjäger",
-      "source": "kicker",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Vitik auf Gladbachs Zettel - Wechselt Lukaku erstmals nach Spanien?",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "\"Mit einem Zehner zu Aldi\": Die Sprüche des Sportjahres 2026",
       "source": "kicker",
       "sentiment": 0
     }
