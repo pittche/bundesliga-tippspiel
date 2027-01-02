@@ -1,6 +1,91 @@
 {
   "news": [
     {
+      "title": "Wechseln João Félix & Raum ablösefrei? Diese Stars dürfen ab 1. Januar verhandeln",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Union Berlin bestätigt Selke-Transfer: Marktwertgerechte Ablöse",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Hertha BSC leiht TSG Hoffenheims Moerstedt",
+      "source": "transfermarkt",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Waldhof Mannheim ernennt Mrosko zum Sportdirektor",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Raum als Wertvollster 2027 ablösefrei – Trio um BVB mit meisten auslaufenden Verträgen",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Holstein Kiel verpflichtet Heidenheims Kerber – Vorgriff auf Sommer",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Borussia Mönchengladbach schickt Pereira Cardoso aus Belgien in die Schweiz",
+      "source": "transfermarkt",
+      "sentiment": 0
+    },
+    {
+      "title": "Mainz 05 vor Transfer von WAC-Talent Niklas Ramsbacher",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Hertha BSC gibt Eigengewächs Mamuzah Lum ab – Wensing und Hummel zurück zu Ex-Klubs",
+      "source": "transfermarkt",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Ipswich Town stellt Benítez als neuen Trainer vor",
+      "source": "transfermarkt",
+      "sentiment": 0.4
+    },
+    {
+      "title": "\"Würde durchaus helfen\": Can gibt Trainings-Comeback",
+      "source": "kicker",
+      "sentiment": 0.6
+    },
+    {
+      "title": "\"Beim Frühstück sahen sie ganz gut aus\": Books Bestandsaufnahme zum neuen Jahr",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Kapitän Can zurück auf dem Platz - Kobel trainiert individuell",
+      "source": "kicker",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Transfer fix: Union holt Selke zurück nach Deutschland",
+      "source": "kicker",
+      "sentiment": 0.33
+    },
+    {
+      "title": "Union in finalen Verhandlungen: Selke vor Deutschland-Rückkehr",
+      "source": "kicker",
+      "sentiment": 0.35
+    },
+    {
+      "title": "\"Werde alles dafür tun\": Werder-Leihgabe Mbangula will in Bologna bleiben",
+      "source": "kicker",
+      "sentiment": 0
+    },
+    {
+      "title": "Köln freut sich zum Jahresstart über vier Rückkehrer",
+      "source": "kicker",
+      "sentiment": 0.45
+    },
+    {
       "title": "Friedlicher Abschied von Manchester United: JJ Gabriel unterschreibt bei Real Madrid",
       "source": "transfermarkt",
       "sentiment": 0
@@ -61,94 +146,9 @@
       "sentiment": 0.5
     },
     {
-      "title": "VfB bricht Arevalo-Leihe ab - Bayern spricht mit Liverpool wegen Ngumoha",
+      "title": "Kiel stellt Alidou für Gespräche frei - Gladbachs Pereira Cardoso per Leihe in die Schweiz",
       "source": "kicker",
       "sentiment": 0.35
-    },
-    {
-      "title": "Marktwert mit 31 gesteigert: Leistungsträger Hermoso verlängert bei AS Roma",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Eintracht Braunschweig: Rapids Ahoussou fällt durch Medizincheck",
-      "source": "transfermarkt",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Bristol City verpflichtet Ex-Arsenal-Profi Ramsey von Oxford",
-      "source": "transfermarkt",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Nowotny über Real Madrid, Arsenal und Bayer Leverkusens verpasstes Triple",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Wirtz glänzt bei starkem Liverpool-Comeback – Arsenal baut Vorsprung aus",
-      "source": "transfermarkt",
-      "sentiment": 0.6
-    },
-    {
-      "title": "Lasse Günther mit DFB-Traum: Warum SV Elversberg statt Werder Bremen",
-      "source": "transfermarkt",
-      "sentiment": 0
-    },
-    {
-      "title": "Bayern-Kandidat Rashford macht sich bei Manchester United unverzichtbar",
-      "source": "transfermarkt",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Bundesliga-Wandervogel Polter: Vollrausch bei Union und machtlos auf Schalke",
-      "source": "transfermarkt",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Weltweite Torjäger 2026: Ex-FCA-Flopp Beljo vor Haaland, Kane die Nr. 1",
-      "source": "transfermarkt",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Mainz 05: Hollerbach erneut schwer verletzt - Saison beendet",
-      "source": "transfermarkt",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Bittere Parallele: Hollerbach fehlt Mainz bis Saisonende",
-      "source": "kicker",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
-      "source": "kicker",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Krank, verletzt, ausgebremst: Der Stand bei Leverkusens Jungprofis",
-      "source": "kicker",
-      "sentiment": 0.13
-    },
-    {
-      "title": "Nach Botafogo-Abstieg: Neue Situation für Hoffenheims Chaves",
-      "source": "kicker",
-      "sentiment": -0.7
-    },
-    {
-      "title": "PSG plant Angebot für Yildiz - Vitik im Anflug auf Gladbach - Lukaku nach Spanien?",
-      "source": "kicker",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Bolognas Vitik auf dem Sprung nach Gladbach",
-      "source": "kicker",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Kein Einsatz seit September: Union und Juranovic lösen Vertrag auf",
-      "source": "kicker",
-      "sentiment": 0
     }
   ]
 }
